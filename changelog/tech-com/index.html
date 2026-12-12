@@ -1,0 +1,844 @@
+<!DOCTYPE html><html lang="en" data-arrival-site="astrolog"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Tech Com — Changelog</title><meta name="description" content="What's shipped for Tech Com, in plain language."><meta name="theme-color" content="#06050e"><link rel="icon" href="/changelog-astro-public/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/changelog-astro-public/favicon.png"><link rel="alternate" type="application/rss+xml" title="PIR® AstroLog changelog" href="https://psychedelicsinrecovery.github.io/changelog-astro-public/rss.xml"><!-- Link previews (Discord, WhatsApp, iMessage, Telegram…): every URL absolute, a real JPEG. --><link rel="canonical" href="https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com"><meta property="og:site_name" content="PIR® AstroLog"><meta property="og:type" content="website"><meta property="og:url" content="https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com"><meta property="og:title" content="Tech Com — Changelog"><meta property="og:description" content="What's shipped for Tech Com, in plain language."><meta property="og:image" content="https://psychedelicsinrecovery.github.io/changelog-astro-public/og/page/porch.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The PIR® AstroLog's porch: what's shipped, and how it works, over a patch of night sky."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="Tech Com — Changelog"><meta name="twitter:description" content="What's shipped for Tech Com, in plain language."><meta name="twitter:image" content="https://psychedelicsinrecovery.github.io/changelog-astro-public/og/page/porch.jpg"><meta name="twitter:image:alt" content="The PIR® AstroLog's porch: what's shipped, and how it works, over a patch of night sky."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"><!-- PIR's arrival kit, served from the hub. Load order matters: kit CSS, PIR's kit CSS, then the
+         design system and this site's layer. The scripts stay in <head> (not deferred) so the
+         visitor's light, motion and contrast apply before first paint. --><link rel="stylesheet" href="https://psychedelicsinrecovery.github.io/arrival/arrival.css"><link rel="stylesheet" href="https://psychedelicsinrecovery.github.io/arrival/org.css"><script src="https://psychedelicsinrecovery.github.io/arrival/org.js"></script><script src="https://psychedelicsinrecovery.github.io/arrival/arrival.js"></script><link rel="stylesheet" href="/alex-desk-public/assets/alex.css"><link rel="stylesheet" href="/changelog-astro-public/astrolog.css"></head><body class><a class="skip" href="#main">Skip to content</a><div class="progress" aria-hidden="true"></div><canvas id="starfield-canvas" aria-hidden="true"></canvas><!-- One row at every width: the brand, the kit's navbar (from org.js: it folds into "More", then
+         into a Menu button below 1100px, rather than wrapping) and the kit's tools. --><header class="top"><div class="wrap"><a class="brand" href="/changelog-astro-public/" aria-label="PIR® AstroLog, porch"><img src="/changelog-astro-public/favicon.svg" alt="" width="34" height="34"><span class="arr-brand-text"><span class="word">AstroLog</span> <small>PIR®</small></span></a><arrival-nav current="changelog"></arrival-nav><arrival-controls></arrival-controls></div></header><main id="main"><div class="wrap page-head" style="max-width:860px"><a class="crumb" href="/changelog-astro-public/changelog"><i class="ph-fill ph-arrow-left" aria-hidden="true"></i>All projects</a><h1><i class="ph-fill ph-wrench title-ic" aria-hidden="true"></i> Tech Com</h1><p class="lede">The committee that keeps the clocks wound - minutes and infrastructure, from Tech 2.0 to the AstroLog (Tech 3.0).</p><div class="stats"><span><b>41</b> entries</span></div><div class="desk-cta" style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:.55rem;align-items:center"><a href="https://psychedelicsinrecovery.github.io/techcom-desk-public/" style="display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1.05rem;border-radius:999px;background:var(--accent);color:var(--on-accent);font-weight:700;text-decoration:none;box-shadow:0 4px 18px rgba(6,5,14,.35)"><i class="ph-fill ph-lifebuoy" aria-hidden="true"></i> Looking for the helpdesk? Open the TechCom Desk</a><a href="https://psychedelicsinrecovery.github.io/alex-desk-public/#desks" style="display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1.05rem;border-radius:999px;background:var(--surface-muted);color:var(--heading);font-weight:600;border:1px solid var(--line-strong);text-decoration:none"><i class="ph-fill ph-ticket" aria-hidden="true"></i> Every helpdesk</a></div></div><section class="band" style="padding-top:.5rem;padding-bottom:4.5rem" aria-label="Tech Com entries"><div class="wrap" style="max-width:860px"><div class="controls"><label class="searchbar"><i class="ph-fill ph-magnifying-glass" aria-hidden="true"></i><input type="search" id="search-input" placeholder="Search entries" aria-label="Search changelog entries"></label><div class="tabs" role="group" aria-label="Filter by priority"><button type="button" data-priority="all" aria-pressed="true">All</button><button type="button" data-priority="P1-high" aria-pressed="false">High</button><button type="button" data-priority="P2-medium" aria-pressed="false">Medium</button><button type="button" data-priority="P3-low" aria-pressed="false">Low</button></div></div><ol class="chart" id="changelog-list"><li class="chart-month" data-month="2026-12">December 2026</li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="tl;dr gets a glow-up; in-person page gets its pacific-time note; in-person calendar import staged <div class=&quot;tldr&quot;>
+<p><strong>small print, big invite.</strong> every tl;dr disclosure now glows softly until opened, hovers as a pill, and says &quot;tap to unfold&quot; / &quot;fold&quot; so people know it's clickable (reduced-motion and print safe). the in-person page gained the pacific-time calendar note above the local-times line. an 18-series ics import file for the pir® in-person meetings calendar is built and staged - gcal refused to load data tonight, so the import flies at the next session.</p>
+</div>
+
+<details><summary>unfold the full story ▾</summary>
+
+<h2>astrolog</h2>
+
+<ul>
+<li>root cause for missing foyer entries: the foyer/picker buckets by the <code>repo:</code> frontmatter slug; <code>repo: changelog-astro</code> lands in an unnamed fallback that shows only in &quot;latest shipped&quot;. all three dec 5 entries re-bucketed and verified on main: uk pins → <code>tech-com</code>, santa cruz/embeds → <code>wordpress</code>, in-person consistency → <code>wordpress</code>.</li>
+<li>astrolog.css: folded summaries pulse a soft violet glow, hover as a pill that nudges right, chevron rotates, and an explicit &quot;tap to unfold&quot; / &quot;fold&quot; label sits at the row's end. honors prefers-reduced-motion; print shows content without the affordance (0d9dd28).</li>
+</ul>
+
+<h2>in-person page (post 11150)</h2>
+
+<ul>
+<li>&quot;the calendar displays meetings in pacific time (pst/pdt)...&quot; note added directly above &quot;all times listed below are in their respective location's time zones&quot;.</li>
+<li>online page key + hybrid calendar source verified in the database; if not visible publicly, it's cache.</li>
+</ul>
+
+<h2>in-person calendar (staged, not imported)</h2>
+
+<ul>
+<li>ics built with 18 recurring series (all us in-person, london, edinburgh, reykjavik monday) at /users/christopherwilson/downloads/pir-in-person-import.ics.</li>
+<li>gcal import blocked tonight by &quot;calendar could not load the data&quot;; toolkit api can't help (primary-calendar-only, no recurrence). import into the in-person calendar next session, then verify series.</li>
+<li>flagged for review before import: austin friday series is struck-through/location-tba on the site (included with contacts); reykjavik's thursday women's meeting omitted.</li>
+</ul>
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-tldr-cta-and-inperson-calendar-staged"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>TL;DR gets a glow-up; In-Person page gets its Pacific-Time note; In-Person calendar import staged<span data-arr-new-tag hidden></span></b><span class="gist">Small print, big invite. Every TL;DR disclosure now glows softly until opened, hovers as a pill, and says &quot;tap to unfold&quot; / &quot;fold&quot; so people know it&#39;s clickable…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">Littlebird + Chris</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="sync-public unblocked again: the priority enum bit us (p0-critical and p1-normal don't exist) <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> - the public mirror froze at 11:51 am while the source repo kept committing: every sync-public run since failed in under 32 seconds on invalidcontententrydataerror — the changelog schema accepts only p1-high | p2-medium | p3-low, and six of today's entries invented p0-critical and p1-normal. all six re-mapped (critical → p1-high, normal → p2-medium) in commits c856289…52f742b; this entry's push is the first fully valid build, so the mirror should catch up with all seven missing entries at once. same failure family as this morning's unquoted-yaml-date bug: frontmatter values are schema, not decoration.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>how it hid:</strong> the failed runs fail fast and silently from the writing side — commits land fine, and the mirror just quietly stops moving. spotted only because chris looked at the live site and noticed entries missing (he was even checking the wrong org's actions at first — o-r-g's changelog-astro, not pir's). the actions log (run #270) named the offending file and the exact enum.</p>
+<p><strong>standing lesson:</strong> every changelog entry's priority must be exactly p1-high, p2-medium, or p3-low — nothing else. verify against the enum before pushing, not after the sync fails.</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-sync-unblocked-priority-enum-fix"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Sync-public unblocked again: the priority enum bit us (P0-critical and P1-normal don&#39;t exist)<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR - The public mirror froze at 11:51 AM while the source repo kept committing: every sync-public run since failed in under 32 seconds on…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star high" data-month="2026-12" data-priority="P1-high" data-search="sync-public unblocked (unquoted yaml date), tri-colour embeds on both meeting pages, 19-series import script rev 3 <div class=&quot;tldr&quot;>
+<p><strong>the pipeline is back.</strong> the sync-public failures since run #236 came down to one thing: an unquoted yaml date in the hybrid-cutover entry - <code>date: 2026-12-05</code> parses as an object, the schema wants a string. quoted it, and the next run deployed in ~90 seconds (6a005a7). every entry written tonight plus the tl;dr unfold cta is now live on the public astrolog. both meeting pages now carry the pistachio service meetings source alongside their regular calendars, and the 19-series import script was rewritten so it needs no apps script service setup at all.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+
+<h2>sync-public.yml - root cause and fix</h2>
+<ul>
+<li>runs #236-#245 all died in &quot;build astro site&quot;: <span class=&quot;error&quot;>[invalidcontententrydataerror]</span> - the hybrid-cutover entry's <code>date:</code> was unquoted, so yaml handed astro a date object where the schema wants a string.</li>
+<li>fix: quote the date (commit 51a6af8). one poisoned file had been failing every build after it - ten runs, six hours of apparent &quot;exit code 1&quot; mystery.</li>
+<li>confirmed green: &quot;deploy astro build&quot; landed on changelog-astro-public at 07:02:30z, ninety seconds after the fix.</li>
+<li>lesson for every future entry: <strong>always quote frontmatter dates</strong> in changelog .md files.</li>
+</ul>
+
+<h2>meeting pages - tri-colour embeds</h2>
+<ul>
+<li>root cause of the online page's missing hybrid calendar found earlier tonight: the page is elementor-built, so post_content edits never rendered. the real html widget (afe0ce3) now carries the full embed: a centered 1000px wrapper, one iframe with three sources (online peacock, hybrid blueberry, service pistachio), and a three-bullet colour key.</li>
+<li>in-person page (post 11150): same treatment applied surgically - service calendar src added to the iframe, service meetings bullet added to the key, wrapper untouched (it was never removed). sql writes are read-only on the bridge, so the change went through a verified full-content update: exactly one occurrence of each target string, replaced, pushed.</li>
+<li>next colour when the calendar exists: citron &quot;pir® special events&quot; - chris creates the calendar in the gcal ui (no create-calendar tool available), then the citron source joins both embeds and fots moves home to it.</li>
+<li>the doubled &quot;calendar shown in pacific time&quot; heading is intentional per chris - left in place.</li>
+</ul>
+
+<h2>in-person calendar import - script rev 3</h2>
+<ul>
+<li>chris could not click services (+) in apps script, so the script no longer needs it: rev 3 uses urlfetchapp with scriptapp.getoauthtoken() against the calendar rest api directly. same 19 recurring series, idempotent, per-city timezones, reykjavik thursday women's meeting included, austin friday carrying its location-tba caution, denver hq noted as the in-person headquarters meeting.</li>
+<li>new: the script needs its manifest pasted once (oauthscopes for calendar + external requests); both files are in ~/downloads.</li>
+</ul>
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-sync-public-unblocked-and-tricolour-embeds"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>sync-public unblocked (unquoted YAML date), tri-colour embeds on both meeting pages, 19-series import script rev 3<span data-arr-new-tag hidden></span></b><span class="gist">The pipeline is back. The sync-public failures since run 236 came down to one thing: an unquoted YAML date in the hybrid-cutover entry - date: 2026-12-05 parses as an…</span><span class="sub"><span class="pri high">High</span><span class="by">Littlebird + Chris</span></span></span></a></li><li class="star high" data-month="2026-12" data-priority="P1-high" data-search="service-events bug found and fixed: one dropped character in the base64 source; fots + litcom script delivered <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> - the reason service events never appeared on either embed was not cache, not the calendar: the base64-encoded service calendar id in the embed url was one character short (decodes to ...fad483867 instead of ...fad4838667), so google silently rendered nothing for that source. both pages' embeds corrected with the right id. lesson: always decode-verify base64 src params after composing embed urls by hand.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>the typo:</strong> bad string yzkx...zmfkndgzody3qg... (decodes ...483867) vs correct yzkx...zmfkndgzody2n0bn... (decodes ...4838667). a wrong src in a google calendar embed fails silently - no error, just no events. fixed in online widget afe0ce3 and in-person post 11150 content.</p>
+<p><strong>also delivered:</strong> pir-fots-litcom-fix.gs in ~/downloads - one apps script function for the existing pir-inperson project that (1) sets the fots series to banana (colorid 5; the event carried a basil-green event-level override, and gcal's event color 'basil' is the same #0b8043 as our service calendar, which is what made it look like a calendar problem) and (2) replaces litcom's mailchimp tracker-wrapped zoom link with the plain url.</p>
+<p><strong>my maps:</strong> embeds open at the map's last-saved default view; there is no fit-all url parameter - set the view once in the editor and it sticks. chris likes slightly-zoomed-out anyway: pins visible, zooming in feels like an invitation, not a wall of pins.</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-service-embed-base64-typo-fixed"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Service-events bug FOUND and fixed: one dropped character in the base64 source; FOTS + LitCom script delivered<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR - The reason Service events never appeared on either embed was NOT cache, NOT the calendar: the base64-encoded Service calendar ID in the embed URL was one…</span><span class="sub"><span class="pri high">High</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="page-cache sticky-save proof, silent widget-save failure, and the hidden apps script default project <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> — chris's hard refreshes kept showing old pages, and byte-level proof found why: the public meeting pages are served from a page cache whose html hash stays byte-identical across saves and only rebuilds on a subsequent save (the sticky-save pattern). one text-widget save also returned success without persisting, so persistence now gets verified by re-read before calling anything live. the recurring-event import's 403 was finally pinned down: apps script auto-creates a hidden default cloud project (464939293280) that appears in no console on any account - the fix is adding the calendar advanced service inside the script editor itself.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>page cache:</strong> fetching <a href=&quot;https://www.psychedelicsinrecovery.org/meetings/online-meetings/&quot;>the online meetings page</a> twice around a re-save returned an identical sha256 both times, while the widget data underneath had changed. the in-person page was verified fully current server-side (banana f6bf26 / basil 0b8043 embed colors, 900px height, gsr dst line, time.is converter link). cache rebuilds lag saves by minutes - a verification pass is scheduled to confirm the flush.</p>
+<p><strong>silent save failure:</strong> one update returned <code>success: true</code> but the stored element data was unchanged when read back. re-pushing the same payload did persist. lesson: for this wordpress bridge, verify with a read-back before declaring any change live.</p>
+<p><strong>the 403:</strong> chris checked every google account and could not find project 464939293280 anywhere - because apps script default cloud projects are hidden from the console project list on every account. the two visible zoom.main.pir projects (137878882569, 996188755053) both have the calendar api enabled but are not the project the script uses. remedy: in the apps script editor, services (+) &amp;rarr; google calendar api (auto-enables the api on the script's hidden default project), or repoint project settings to the pir service calendar project (996188755053). no cloud console account juggling needed.</p>
+<p><strong>still open:</strong> the litcom recurring event's description still carries the mailchimp tracker-wrapped zoom link (the calendar api route refuses non-primary calendars); the fix waits on browser-attach authorization or a manual paste of the plain zoom url.</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-page-cache-sticky-save-and-hidden-default-project"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Page-cache sticky-save proof, silent widget-save failure, and the hidden Apps Script default project<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR — Chris&#39;s hard refreshes kept showing old pages, and byte-level proof found why: the public meeting pages are served from a page cache whose HTML hash stays…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="p0-p4 priority scale proposed; same-day sort tiebreaker designed; chevron unification specced — handoffs placed in mystarch and 1obsidian <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> - making the outage the standard: chris wants p0-critical across every gh org's changelog — proposed enum p0-critical (red) / p1-high (orange) / p2-medium (yellow) / p3-low (green) / p4-normal (purple). full handoff written to mystarch + 1obsidian (agent-sync/created-by-littlebird/2026-12-06-p0-p4-priority-rollout-handoff.md). also answered the sorting question with source evidence, and designed the fix. pilot org: this repo.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>sorting truth (chris asked)</strong> - newestfirst in astro/src/lib/projects.ts compares only the frontmatter date (day granularity), tiebreaks by slug alphabetically desc. so dec 6's entries are in reverse-slug order, not accomplishment order. fix designed: optional time: frontmatter ('hh:mm'), newestfirst tiebreaks on it; do not put a full datetime in date (monthlabel/shortdate do iso.split('-').map(number) and nan out). new entries from littlebird carry time: from now on — this entry is the first.</p>
+<p><strong>chevron unification</strong> - older rows use line-stroke phosphor carets, newer use the ::before triangle fallback, and some right sides carry literal '→'/'▾' text. standard: one left ph-caret-right per row, rotates 90deg open; triangle only as fallback; strip manual text arrows. full spec in the handoff.</p>
+<p><strong>rollout mechanics</strong> - per-repo: content schema enum, projects.ts priority map, [repo]/index.astro data-priority pills, shared alex.css .pri tones. old enum values stay valid forever. flag raised: chris wrote '1high-yellow' — assumed typo, orange proposed, to confirm.</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-p0-p4-plan-and-sorting-answer"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>P0-P4 priority scale proposed; same-day sort tiebreaker designed; chevron unification specced — handoffs placed in Mystarch and 1Obsidian<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR - Making the outage the standard: Chris wants P0-critical across every GH org&#39;s changelog — proposed enum P0-critical (red) / P1-high (orange) / P2-medium…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star high" data-month="2026-12" data-priority="P1-high" data-search="notes consolidated into modals; viewport trimmed to 1000px; map disclaimer; cleanlitcomdescription delivered <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> - both meeting pages' scattered note strings (timezone line x2, dst note, pt/et line, canonical-calendar note) are now consolidated into a single subtle '📋 calendar notes' button that opens a clean native modal, on both pages. embeds trimmed 1050 to 1000px (fots at 8:30pm pst is the latest event - no taller than needed). the in-person modal also carries a new map-view disclaimer: the my maps embed opens at its saved default view; if misaligned, open in my maps, zoom to fit, done (or email tech@). delivered cleanlitcomdescription() in the downloads .gs to replace the mangled anchor markup left by the 12:09 regex splice - plain-text description with the bare zoom url, which gcal auto-links.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>modal pattern:</strong> a small html widget/post-content block - styled button + native &amp;lt;dialog&amp;gt; + 3-line script - no elementor pro popups needed. online: pirnotesbtn/pirnotesdlg in text widget 5a3e269 (duplicate bottom time.is heading e292c59 removed with approval). in-person: piripnotesbtn/piripnotesdlg in post 11150, carrying the map-view fix disclaimer too. the scroll-position memory chris noticed is browser scroll restoration, not page code - not controllable from the page.</p>
+<p><strong>viewport:</strong> 1000px on both embeds (url param + iframe attr). gcal embed still exposes no hour-range control; 7am grid start is google's.</p>
+<p><strong>lesson recorded:</strong> splicing an html description by regex in apps script corrupted the anchor (href=&quot;&amp;lt;https://...&quot; with &amp;lt;u&amp;gt;&amp;lt;/u&amp;gt; artifacts). when cleaning rich-text descriptions, replace with clean plain text - gcal auto-links bare urls - rather than surgically editing html.</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-notes-modals-viewport-1000-map-disclaimer"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Notes consolidated into modals; viewport trimmed to 1000px; map disclaimer; cleanLitcomDescription delivered<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR - Both meeting pages&#39; scattered note strings (timezone line x2, DST note, PT/ET line, canonical-calendar note) are now consolidated into a single subtle &#39;📋…</span><span class="sub"><span class="pri high">High</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="modal glow-up: animated cta buttons, emoji-rich dialogs, secondary meeting-list modal, map key becomes a modal <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> - per chris's design pass: all note modal buttons are now animated pill ctas (soft pulse ring, hover scale) with emoji-rich formatted dialogs. online page now has two modals: primary (timezones/dst/early birds) above the zoom-links line, and a secondary 'about the meeting list below' (pt/et + canonical/let-us-know) beneath it. on the in-person page the static map &amp; calendar key box became a pulsing 'map legend &amp; key' button whose dialog holds the legend plus the map-view-fix disclaimer, the red 'all times listed below...' line is back outside under the notes button, and reykjavik's thursday line gained its pipe: 18:30 - 19:30 | women's meeting.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>pattern:</strong> shared &amp;lt;style&amp;gt; block (keyframes pirpulse blue / pirpulsep purple, .pir-cta pill, .pir-dlg dialog), native &amp;lt;dialog&amp;gt; + showmodal(), one listener per button. green low-key cta for the secondary list modal so it doesn't compete with the primary. widget verified stored post-save.</p>
+<p><strong>script note:</strong> chris's 12:33 run executed fixfotsandlitcom again (only fots logged) - cleanlitcomdescription still awaits a run; pick it in the function dropdown. fots is already banana; no harm done.</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-modal-glow-up-animated-ctas"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Modal glow-up: animated CTA buttons, emoji-rich dialogs, secondary meeting-list modal, map key becomes a modal<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR - Per Chris&#39;s design pass: all note modal buttons are now animated pill CTAs (soft pulse ring, hover scale) with emoji-rich formatted dialogs. Online page now has…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="mobile-visible unfold cta, legend de-duplicated, calendars trimmed to 900, backfill folded into the in-person script <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> - chris's pre-script tweak round: provo now gets 🎿 (ski country) so no emoji is reused (denver keeps 🏔️ hq). the redundant 'pir®' came out of the four calendar legend bullets on both meeting pages — page context implies it. both embeds trimmed 1000→900px. the tl;dr unfold cta now breathes with a wider glow ring (8px/18%) and the 'tap to unfold' label itself pulses — visible on mobile where there's no hover (2a87d76). the downloads script was rewritten as addinpersonemojisandbackfill(): one run re-titles all 19 series and backfills the past weeks (weekly −7/−14/−21d, biweekly −14/−28d, monthly 1st/3rd/last get last month's matching date), deduped and idempotent.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>legend cleanup</strong> - both pages' colored bullet keys now read '● in-person meetings • hybrid meetings • service meetings • special events' (online page: online first) — same hexes (#8e24aa / #3f51b5 / #0b8043 / #f6bf26). page headers already carry the pir® brand; the key doesn't need to repeat it four times.</p>
+<p><strong>height</strong> - 900px on both embeds (both the &amp;height= url param and the iframe attribute). early birds still scroll up inside the grid.</p>
+<p><strong>backfill logic</strong> - past instances are standalone events copied from each series (summary/description/location, same time-of-day), because monthly-rule series (1st/3rd friday, 1st tuesday) can't be safely shifted backward without breaking rule conformance. dedupe checks for an existing event with the same title in the window; re-runs are no-ops. awaiting chris's run of addinpersonemojisandbackfill().</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-legend-dedupe-height900-backfill-script"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Mobile-visible unfold CTA, legend de-duplicated, calendars trimmed to 900, backfill folded into the in-person script<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR - Chris&#39;s pre-script tweak round: Provo now gets 🎿 (ski country) so no emoji is reused (Denver keeps 🏔️ HQ). The redundant &#39;PIR®&#39; came out of the four calendar…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star high" data-month="2026-12" data-priority="P1-high" data-search="in-person import complete: all 19 series live; online page headings tamed; embeds raised to 1050px <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> — the 19-series in-person calendar import is complete and api-verified: every recurring series from san diego to reykjavik (including the ann arbor 1st/3rd friday split, both reykjavik meetings, and the austin location-tba caution) now lives on the pir(r) in-person meetings calendar. the unlock: adding the google calendar advanced service inside the apps script editor, which enables the api on the script's hidden default cloud project. meanwhile the online page's two giant red underlined gradient &quot;calendar shown in pacific time&quot; headings - the source of the recurring 'weird wrapper' look - were restyled to the subtle gray-italic treatment, and both pages' embeds were raised to 1050px to show roughly the 5:30 am-8:30 pm pt band.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>import complete (19/19):</strong> after chris clicked services (+) in the apps script editor, the 11:04 am run created all 19 series in one pass; a calendar api listing of the in-person calendar confirmed every series with correct recurrence. root cause of the week-long 403: apps script's auto-created default cloud project (464939293280) is hidden from the console project list on every account - the script's own services (+) menu enables the api on it without ever touching the cloud console.</p>
+<p><strong>headings tamed:</strong> the online page's two &quot;calendar shown in pacific time&quot; heading widgets were rendering bright red (#f50707), underlined, text-shadowed, and wrapped in a purple-to-red gradient effect - the 'weird formatting' reported repeatedly. both now match the in-person page's subtle treatment: centered gray (#777777) 16px italic, time.is converter link retained. tooling lesson: the wordpress bridge's update merges settings rather than replacing them, and silently ignores empty-string/empty-array neutralization values - the fix is explicit harmless values ('none', 'no', a single gray gradient entry).</p>
+<p><strong>heights:</strong> both embeds (online widget and in-person page) raised 900 to 1050 px - url height param and iframe attribute together - approximating the desired 5:30 am-8:30 pm pt viewport. google embeds expose no hour-range control; height is the only lever.</p>
+<p><strong>explained, not bugs:</strong> fots showing green in the online embed was the stale page cache still serving the old olive-citron color (the special events fots event carries no color override; banana #f6bf26 is saved and will render on flush). no service events show this week because there are none - litcom is tue dec 8, gsr dec 19, pr sat jan 2.</p>
+<p><strong>still open:</strong> the litcom event description's mailchimp tracker-wrapped zoom link (plain url on file; needs browser-attach authorization or a manual paste), and the online page cache flush (verification scheduled).</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-inperson-import-complete-and-online-page-tamed"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>In-Person import complete: all 19 series live; online page headings tamed; embeds raised to 1050px<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR — The 19-series In-Person calendar import is COMPLETE and API-verified: every recurring series from San Diego to Reykjavik (including the Ann Arbor 1st/3rd Friday…</span><span class="sub"><span class="pri high">High</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="idle bobs everywhere + the right kit caret finally rotates (inline-element transform gotcha) <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> - final polish of the day: all wp modal cta buttons (both meeting pages) now idle-bob gently (pirbob, 3.6s) alongside their color pulses, with prefers-reduced-motion turning it all off. the astrolog closed tl;dr rows bob too (summarybob 3.4s, alongside the glow ring and the pulsing 'tap to unfold' label) — 5c55b09. bonus root-cause: the right kit caret never rotated open because it's an inline <i> element, which silently ignores css transform; display:inline-block fixes it, now both chevrons turn 90° when an entry unfolds.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>motion language, complete</strong> - idle: color pulse ring + gentle bob (no pointer needed — this is what mobile users see); hover: springy bounce; press: push-in. hover temporarily replaces the idle animations, then they resume.</p>
+<p><strong>css gotcha worth remembering</strong> - transform/rotate does nothing on inline elements. phosphor carets rendered as <i class=&quot;ph ph-caret-right&quot;> are inline by default; the rotate(90deg) rule was there all along but never applied until display:inline-block was set.</p>
+<p><strong>backfill note</strong> - chris ran addinpersonemojisandbackfill() at 2:04 pm: 19/19 series titled, 44 past events created, api-verified correct local weekdays (script logs utc dates — one day ahead for evening us meetings).</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-idle-bobs-and-caret-fix"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Idle bobs everywhere + the right kit caret finally rotates (inline-element transform gotcha)<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR - Final polish of the day: all WP modal CTA buttons (both meeting pages) now idle-bob gently (pirBob, 3.6s) alongside their color pulses, with…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="fots moved to pir® special events; four-source calendar embeds on both meeting pages <div class=&quot;tldr&quot;>
+<p><strong>fots has a new home.</strong> the fellowship of the spirit monthly speaker meeting (all three chained generations of the series, including the dead 2024-25 tail) now lives on the new <strong>pir® special events</strong> calendar, verified with zero leftovers on the online calendar. both meeting pages now embed <strong>four sources</strong> - online (peacock), hybrid (blueberry), service (pistachio), special events (citron) - with matching four-bullet colour keys. the in-person page's calendar also gained the same 1000px container as the online page and was widened to 1000px, so it is no longer the small one.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+
+<h2>fots move</h2>
+<ul>
+<li>the move api refused the continuation-series id (instance-style ids cannot change organizer); moving the base series id worked and carried the whole chain - dead base (until 2025, old zoom), 2025-26 continuation, and the open-ended live series (last friday monthly, 7-8:30 pm pt, zoom 825 7489 6864).</li>
+<li>verified both sides: zero fots remaining on the online calendar; all pieces present on pir® special events. citron colouring travels with the events.</li>
+</ul>
+
+<h2>embeds</h2>
+<ul>
+<li>online page (elementor widget afe0ce3): four-source iframe + four-bullet key inside the 1000px centered container.</li>
+<li>in-person page (post 11150): same container treatment, iframe widened 800 to 1000, citron source and special events bullet added alongside the existing three.</li>
+<li>service meetings calendar verified to contain its three recurring series (litcom, gsr, pr); embeds pull them as soon as the iframe cache turns over.</li>
+<li>discrepancy noted for chris: the pr committee event on the service calendar says 1st saturday, while the service site's pr page says 2nd saturday @ 8:30 am pt - one of them is wrong, chris decides.</li>
+</ul>
+
+<h2>in-person calendar import</h2>
+<ul>
+<li>chris's first script run hit 403 service_disabled - the apps script default cloud project has never used the calendar rest api. one-click fix: the activationurl in the error log (enable calendar api for project 464939293280), then rerun importinperson() unchanged; the script is idempotent.</li>
+</ul>
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-fots-moved-and-four-source-embeds"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>FOTS moved to PIR® Special Events; four-source calendar embeds on both meeting pages<span data-arr-new-tag hidden></span></b><span class="gist">FOTS has a new home. The Fellowship of the Spirit monthly speaker meeting (all three chained generations of the series, including the dead 2024-25 tail) now lives on…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">Littlebird + Chris</span></span></span></a></li><li class="star high" data-month="2026-12" data-priority="P1-high" data-search="fots-green root cause found; pages flushed; one-script fix delivered for fots color + litcom tracker <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> - both wordpress pages finally flushed (w3 total cache on its own timer): online page now shows the gray-italic headings, dst note, centered 1000px wrapper, and the in-person embed at 1050px shows the pink week beautifully. root cause of the stubborn green fots: the event itself carries a basil-green color override (gcal event color named basil, #0b8043 - same hex as our service calendar), which embeds always paint over the calendar color. delivered a one-function apps script fix (pir-fots-litcom-fix.gs) that sets fots to banana (colorid 5) and replaces litcom's mailchimp tracker-wrapped zoom link with the plain url - run it in the existing pir-inperson project where the calendar service is already enabled.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>cache mystery closed:</strong> bridge widget/post saves do not fire w3tc purge hooks; pages flush on w3tc's own timer (roughly an hour). chris also ran w3tc + autoptimize resets manually. wpx cdn left alone on purpose - page speed for members is not the problem.</p>
+<p><strong>api hard blocks confirmed:</strong> the calendar toolkit refuses event patches on non-primary calendars ('cards that change an event only support the primary calendar') and refuses color_id on action-card patches. google calendar embeds also expose no hour-range control - iframe height is the only lever; the grid's 7am start is google's, not ours.</p>
+<p><strong>map default view:</strong> my maps embeds open at the map's last-saved default view; there is no fit-all url parameter. fix is to zoom the map in the my maps editor to fit all pins with margin and let it save - zoomed-out-first also matches chris's preference for inviting interaction rather than overwhelming.</p>
+<p><strong>standing rule reinforced:</strong> never paste newsletter copy into calendar events or pages - mailchimp/brevo click-trackers expire and take the join link with them. the litcom event description still carries one; the .gs script fixes it.</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-fots-green-root-cause-and-one-script-fix"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>FOTS-green root cause found; pages flushed; one-script fix delivered for FOTS color + LitCom tracker<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR - Both WordPress pages finally flushed (W3 Total Cache on its own timer): online page now shows the gray-italic headings, DST note, centered 1000px wrapper, and…</span><span class="sub"><span class="pri high">High</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="emoji cherry on top: in-person event titles get city emoji + pir®, ctas everywhere get bounce + push <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> - litcom description cleanup confirmed by chris's 12:48 apps script run (clean plain-text + bare zoom url, 'done :-)'). the secondary 'about the meeting list below' button now shares the full animated cta treatment (green pulse). hover on any pir-cta button plays a springy bounce, press pushes in. the astrolog tl;dr unfold cta got the same unfoldbounce/push treatment in astrolog.css (23497cc), reduced-motion respected. all 19 in-person calendar series get city emoji + pir® titles via a new apps script, /users/christopherwilson/downloads/pir-inperson-emoji-titles.gs — awaiting chris's run.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>emoji titles (pending chris's run)</strong> - series ids read live from the calendar api; the script patches each recurring series by id, normalizing pir(r) → pir® while it's in there: ☀️ san diego, 🏄 santa cruz, ⛵ port townsend, 🏔️ denver (headquarters), 🍕 chicago, 🌱 st. charles (rootbound), 👑 charlotte (queen city), 🗽 nyc, 🎸 nashville/goodlettsville, 🦇 austin ×2 (congress ave bats), 🤠 dallas, ⛰️ provo, 🎓 ann arbor ×2, 🇬🇧 london, 🏴󠁧󠁢󠁳󠁣󠁴󠁿 edinburgh, 🇮🇸 reykjavík ×2 (monday all / thursday women).</p>
+<p><strong>cta motion language</strong> - pir-cta buttons: idle color pulse (blue/purple/green) + hover springy pirbounce (scale up, dip, settle) + active push (scale .94). astrolog summary rows: unfoldbounce on hover, scale .98 on press; join the existing unfoldglow idle pulse. prefers-reduced-motion turns the new animations off.</p>
+<p><strong>done earlier today</strong> - litcom description restored to clean plain text by chris's 12:48 run of cleanlitcomdescription (the last straggler from the tracker-link fixes).</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-emoji-titles-and-cta-bounce"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Emoji cherry on top: in-person event titles get city emoji + PIR®, CTAs everywhere get bounce + push<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR - LitCom description cleanup confirmed by Chris&#39;s 12:48 Apps Script run (clean plain-text + bare Zoom URL, &#39;Done :-)&#39;). The secondary &#39;About the meeting list…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="emoji + backfill run verified: 19/19 titles crowned, 44 past events planted, weekday integrity confirmed <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> - chris ran addinpersonemojisandbackfill() at 2:04 pm: all 19 in-person series re-titled with city emoji + pir® and 44 past standalone events created across 15 series (4 correctly skipped as already covered). calendar api read-back verified: titles live, locations/descriptions carried over, and every backfill lands on the correct local weekday — the script's log dates are utc-shifted, so '2026-12-06' for provo is actually saturday dec 5 local. the 6:30 pm mt saturday rule holds.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>why some showed '0 past events (already there)'</strong> - austin 1st tuesday, ann arbor 1st/3rd friday and london 1st monday are monthly rules whose series already had past instances (started before this month), so the dedupe-by-title check found them and skipped. weekly/biweekly series were imported with future-first starts, so they needed standalone past copies.</p>
+<p><strong>utc log caveat (worth remembering)</strong> - the backfill helper logs iso.substring(0,10) in utc. late-evening us events log as the next day (e.g., provo sat 6:30 pm mt = dec 6 01:30 utc, logged '2026-12-06' though the event is sat dec 5). spot-check against the api confirmed all 44 events on correct weekdays.</p>
+<p><strong>apps script files</strong> - chris renamed the script files in the google ui (cleaner project); appsscript.json cannot be renamed (google-fixed manifest). the manifest.json sidecar from the import was optional documentation, not required.</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-emoji-backfill-verified"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Emoji + backfill run verified: 19/19 titles crowned, 44 past events planted, weekday integrity confirmed<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR - Chris ran addInPersonEmojisAndBackfill() at 2:04 PM: all 19 In-Person series re-titled with city emoji + PIR® and 44 past standalone events created across 15…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="online page was elementor-masked; calendar-service fixed; 19-series import script staged; sync-public failing early <div class=&quot;tldr&quot;>
+<p><strong>the online page's calendar was wearing a mask.</strong> it renders from elementor data, not post_content, so the hybrid calendar and colour key added earlier never showed. the real elementor html widget now carries the dual-source iframe plus the online/hybrid key. the service subdomain's calendar-service page got its margins back (bare iframes wrapped in a centered 1000px container). a ready-to-run apps script with all 19 recurring in-person series (reykjavik thursday women's meeting included) is staged in downloads. the sync-public.yml deploy has been failing in seconds since 7:25 pm; diagnosed as an early-step death, log needed.</p>
+</div>
+
+<details><summary>unfold the full story ▾</summary>
+
+<h2>online meetings page (post 31) - elementor discovery</h2>
+<ul>
+<li>get_page_structure confirmed post 31 renders from elementor data; wp_posts.post_content edits are invisible on it. that is why the hybrid calendar and key never appeared despite being in the database.</li>
+<li>elementor html widget afe0ce3 updated: dual-src iframe (online peacock #039be5 + hybrid blueberry #3f51b5, 800x600) and the key line (online/hybrid dots) inside the same widget. widget settings verified; rendered html still served stale at check time - cache flush should reveal it.</li>
+<li>duplicate &quot;calendar shown in pacific time&quot; heading exists in elementor container 5198ee7 (widget e292c59); flagged, not removed pending chris.</li>
+<li>lesson: always run get_page_structure before editing a main-site page; elementor pages need update_widget, not update_post.</li>
+</ul>
+
+<h2>service subdomain: calendar-service (post 693)</h2>
+<ul>
+<li>root cause of the fullwidth/margin loss: the page was two bare 100%-width iframes with no container.</li>
+<li>fixed: both iframes (week + agenda views of the service meetings calendar) wrapped in a centered 1000px container with 18px padding.</li>
+</ul>
+
+<h2>in-person calendar import - script staged</h2>
+<ul>
+<li>gcal's web import kept bouncing to an empty week grid with &quot;calendar could not load the data&quot; (10+ attempts). backend api verified the in-person calendar is reachable and empty (no duplicate risk).</li>
+<li>wrote /users/christopherwilson/downloads/pir-inperson-calendar-import.gs: 19 recurring series for the in-person calendar, idempotent (skips existing titles), per-city timezones.</li>
+<li>chris corrections applied: reykjavik's thursday women's meeting added (littlebird had wrongly applied his personal attendance filter to public content - lesson recorded); austin friday kept with explicit caution/location-tba text; denver hq event notes it is the in-person headquarters meeting.</li>
+</ul>
+
+<h2>sync-public.yml failing (open)</h2>
+<ul>
+<li>runs #236-#245 exit 1 in 13-22s (full runs take 1:40+). first failure followed commit deb2546, which only added a changelog entry; workflow unchanged since the last success.</li>
+<li>diagnosis so far: dying before the entry-validation step (checkout / setup-node / npm ci window). mcp:github exposes no actions-log tool; the failing run's log (run #245) is the next read.</li>
+<li>until it is fixed, the public mirror changelog-astro-public is stale (last deploy 6:07 pm dec 5), so recent entries and the tl;dr unfold cta are not live.</li>
+</ul>
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-elementor-mask-lifted-and-inperson-import-staged"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Online page was Elementor-masked; calendar-service fixed; 19-series import script staged; sync-public failing early<span data-arr-new-tag hidden></span></b><span class="gist">The online page&#39;s calendar was wearing a mask. It renders from Elementor data, not postcontent, so the hybrid calendar and colour key added earlier never showed. The…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">Littlebird + Chris</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="every tl;dr row gets the same chevron - the build does it, not 140 file edits <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> - three chevron eras had piled up in the astrolog: line-stroke caret plus a text arrow (&quot;read the full story ->&quot;), no caret at all (the css triangle fallback), and the old &quot;unfold the full story&quot; label. instead of editing 140+ markdown files, the build now normalizes every row: one phosphor caret up front, trailing text arrows stripped, wording and casing exactly as written. all 153 rendered summary rows verified uniform on the live mirror. future entries get the same treatment automatically.</p>
+</div>
+
+<details><summary>read the full story</summary>
+
+<h2>what shipped</h2>
+
+<ul>
+<li><strong>astro/src/plugins/normalize-summaries.mjs</strong> - an mdast plugin. for every <code>&amp;lt;summary&amp;gt;</code> in a raw html block: if it does not start with <code>&amp;lt;i class=&quot;ph ph-caret-right&quot;&amp;gt;</code>, that caret is prepended; trailing text arrows (and stray whitespace) are stripped before <code>&amp;lt;/summary&amp;gt;</code>. the css &quot;tap to unfold / fold&quot; label already carries the right-side affordance.</li>
+<li><strong>astro.config.mjs</strong> - wired under <code>mdastplugins</code>.</li>
+<li>commits: 176a06f (first cut), 12047df, 62f19b3 (mdast rewrite), e130670 (wiring). the first two alone were a silent no-op - kept here for the honest trail.</li>
+</ul>
+
+<h2>the lesson that mattered</h2>
+
+<ul>
+<li>the first version was a hast plugin - same shape as base-links.mjs. the build ran green and nothing changed. a local probe of satteri proved why: <strong>hast plugins only visit markdown-generated elements; raw html blocks pass through untouched.</strong> raw html only exists in mdast, as <code>html</code> string nodes, so that is where the fix lives.</li>
+<li>the rewrite was tested end-to-end against the real <code>@astrojs/markdown-satteri</code> package in a sandbox before pushing: caret injected when missing, no double-caret when present, arrows stripped, markdown links untouched.</li>
+</ul>
+
+<h2>verified on the live mirror</h2>
+
+<ul>
+<li>mirror deploy 782a76f (2026-12-06 20:44 utc): <strong>153 of 153</strong> rendered <code>&amp;lt;summary&amp;gt;</code> rows across every entry page start with the kit caret; <strong>zero</strong> end with a text arrow.</li>
+<li>remaining <code>&amp;lt;summary&amp;gt;</code> text on per-repo list pages lives inside <code>data-search</code> attributes (the client-side search payload) and never renders - left as-is.</li>
+<li>the css fallback triangle (<code>.prose summary:not(:has(.ph-caret-right))::before</code>) now effectively never fires; it stays as a safety net.</li>
+</ul>
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-chevrons-unified-build-plugin"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Every TL;DR row gets the same chevron - the build does it, not 140 file edits<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR - Three chevron eras had piled up in the AstroLog: line-stroke caret plus a text arrow (&quot;Read the full story -&quot;), no caret at all (the CSS triangle fallback), and…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="basil &amp; banana embed recolor, taller calendars, gsr dst line, nightly vault sync <div class=&quot;tldr&quot;>
+<p><strong>tl;dr</strong> — the embedded calendars on both meeting pages were recolored to match the calendars' new gcal colors (service = basil green, special events = banana yellow — the old hard-coded citron read too green beside pistachio, and hard-coded src colors were masking the color changes made in the calendar ui). both embeds grew 800→900 px so the 5:30 am–8:30 pm pt band fits with less scrolling. both pages now ask readers to verify meeting times with the embedded calendar and their homegroup's gsr during daylight-saving transitions. the litcom zoom tracker-wrap fix is queued in the browser session; the 19-series in-person import is still blocked on enabling the calendar api on the correct cloud project — the activation link opens under the wrong google account. and the 20-20 vision routine now snapshots assistant notes + custom instructions into the personal 1obsidian vault nightly, replacing the sunset context hub.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+<p><strong>colors:</strong> embed src color params force what an anonymous visitor sees, so changing a calendar's color in the gcal ui never shows until the embed url matches. service moved 7cb342 (pistachio) → 0b8043 (basil), special events c9a227 (citron) → f6bf26 (banana), on both the online and in-person pages, key bullets included.</p>
+<p><strong>height:</strong> both iframes and their url height params raised to 900 so the useful day band renders without scrolling.</p>
+<p><strong>timezone copy:</strong> in-person page — subtle &quot;calendar shown in pacific time — convert your timezone here&quot; (time.is/compare) with &quot;— verify your meeting time with the embedded calendar and your homegroup's gsr during dst transitions.&quot; on its own line; &quot;all times listed below…&quot; bumped to 18 px. online page — the pt/et showcase line now sits directly under the &quot;zoom links are also accessible by clicking on meeting name below&quot; line, and the note widget carries the same gsr dst sentence.</p>
+<p><strong>known open:</strong> the litcom recurring event's description still carries a mailchimp tracker-wrapped zoom link (same expired-tracker failure mode as the dec 2 step study fix); patch planned through the gcal web ui. the in-person calendar import script still 403s — project 464939293280 belongs to a different google account than the one the console opens as, so the api enable never landed. fix in progress via on-screen session.</p>
+<p><strong>vault sync:</strong> the 20-20 vision routine (94770) now writes verbatim nightly snapshots of assistant notes and custom instructions to 1obsidian/context-vault/littlebird/ (dated files with .source.yml sidecars, skip-if-unchanged) — the context hub file is formally sunset in favor of this git-backed flow.</p>
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-06-basil-banana-embeds-gsr-dst-line-vault-sync"><time class="when" datetime="2026-12-06">Dec 6</time><span class="what"><b>Basil &amp; Banana embed recolor, taller calendars, GSR DST line, nightly vault sync<span data-arr-new-tag hidden></span></b><span class="gist">TL;DR — The embedded calendars on both meeting pages were recolored to match the calendars&#39; new gCal colors (Service = Basil green, Special Events = Banana yellow — the…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="uk pins relocated to europe meetings layer - glasgow, london, edinburgh <div class=&quot;tldr&quot;>
+<p><strong>the world map now agrees with geography.</strong> all three uk pins were recreated inside the <em>europe meetings</em> layer with titles and descriptions preserved verbatim, and the north america originals deleted. chris styles the icons/colours next; europe has reykjavik plus glasgow (hybrid), london and edinburgh (in-person). santa cruz still queued.</p>
+</div>
+
+<details><summary>unfold the full story ▾</summary>
+
+<h2>what moved</h2>
+
+<ul>
+<li>pir® glasgow, uk [hybrid] - fridays 6pm-7:30pm gmt (doors 5:45 pm), hybrid 🛜 meeting, zoom link preserved.</li>
+<li>pir® london, uk [in-person] - 1st monday of the month, 6pm-7pm gmt, 📞 contact anne 07850218089.</li>
+<li>pir® edinburgh, uk [in-person] - sundays, 3pm gmt.</li>
+</ul>
+
+<h2>how</h2>
+
+<ul>
+<li>my maps has no layer-move, so each pin was recreated via search + add to map in the europe layer, then the north america original deleted after visual verification.</li>
+<li>descriptions pasted via clipboard to avoid the editor's return-submits quirk.</li>
+<li>flyer images attached to the old pins do not survive recreation - chris re-added them on his styling pass.</li>
+</ul>
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-05-uk-pins-europe-layer"><time class="when" datetime="2026-12-05">Dec 5</time><span class="what"><b>UK pins relocated to Europe Meetings layer - Glasgow, London, Edinburgh<span data-arr-new-tag hidden></span></b><span class="gist">The world map now agrees with geography. All three UK pins were recreated inside the Europe Meetings layer with titles and descriptions preserved verbatim, and the…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">Littlebird + Chris</span></span></span></a></li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="uk pins landed on the world map and a map &amp; calendar key shipped on the in-person page <div class=&quot;tldr&quot;>
+<p><strong>the world map is a family album now.</strong> three uk pins landed (glasgow [hybrid] with the wi-fi icon, london, edinburgh), chris renamed the whole fleet to “pir® city [in-person]” and set the color/icon language, and the in-person meetings page shipped a “map &amp;amp; calendar key” legend describing every pin color, icon, and calendar color. santa cruz pin and a uk description sweep are queued next.</p>
+</div>
+
+<details><summary>read the full entry</summary>
+
+<h2>map conventions (set by chris tonight)</h2>
+
+<ul>
+<li>in-person pins: purple rgb 156,39,176. hybrid pins: dark navy rgb 26,35,126 with the wi-fi symbol (chris tried 103,58,183 first, too close to purple, went back to 26,35,126).</li>
+<li>costa rica and other elders: red rgb 255,82,82 with an “x” icon - paused/historic locations stay visible as history, honored rather than erased.</li>
+<li>denver, co wears the “headquarters” icon - that is where the fellowship is registered. a yellow “special events” idea is parked with the new pir® special events calendar (citron).</li>
+<li>chris renamed every placemark to “pir® city, st [in-person]” / “[hybrid]” and moved descriptions into the proper description fields.</li>
+</ul>
+
+<h2>uk pins added (by littlebird, driving the editor as zoom.main.pir)</h2>
+
+<ul>
+<li><strong>glasgow:</strong> pir® glasgow, uk [hybrid] at the scottish recovery consortium, 2/1, 30 bell st g1 1lg (fridays 6-7:30 pm gmt). honest log: the first attempt was accidentally deleted by a stray click on “remove” in view mode, then rebuilt; title + wi-fi icon confirmed in the layer list.</li>
+<li><strong>london:</strong> pir® london, uk [in-person] at hinde street methodist church, 19 hinde st w1u 2qj (1st mondays 6-7 pm gmt, contact anne).</li>
+<li><strong>edinburgh:</strong> pir® edinburgh, uk [in-person] at sketchy beats cafe, 208 great junction st, leith eh6 5lw (sundays 3 pm gmt).</li>
+<li>description tails leaked into the search box on a few attempts (a my maps focus quirk); a description sweep pass for all three uk pins is queued.</li>
+</ul>
+
+<h2>map &amp;amp; calendar key shipped on the in-person page</h2>
+
+<ul>
+<li>a bordered legend block was spliced into post 11150 between the map embed and the “all times listed below” line: purple pin = in-person, dark-blue wi-fi pin = hybrid, red x = paused/historic, hq icon = denver, plus the google calendar color legend (peacock online · blueberry hybrid · grape pink in-person · pistachio service · banana fots · citron special events / 2026 denver convention).</li>
+<li>verified in the database after push: exactly one legend block, all meeting listings intact. the online-meetings page gets its calendar-color legend when the multi-colour embed lands.</li>
+</ul>
+
+<h2>driving lessons (for the next bird)</h2>
+
+<ul>
+<li>my maps pin cards: the view-mode icon row (palette/pencil/camera/hand/trash) is pixel-position fragile - the pencil moved between cards; capture before every strike.</li>
+<li>the “print map” dialog ambushes via return presses when focus sits on the map toolbar; escape does not dismiss it, the x does.</li>
+<li>type_text drops tail characters on strings longer than ~60 chars; split into chunks under ~40.</li>
+<li>stage manager shrinks the chrome window to a thumbnail whenever it feels like it; re-raise and re-size before each flight.</li>
+</ul>
+
+<h2>next flights</h2>
+
+<ul>
+<li>add the santa cruz, ca pin (mondays 7:30-8:30 pm pst, green magic yoga, 738 chestnut st).</li>
+<li>description sweep for glasgow/london/edinburgh pins; confirm every pin description matches the page.</li>
+<li>multi-colour gcal embed (multiple src params) for the online and in-person pages; online page legend.</li>
+<li>flamingo the two dead slc series on the online calendar via the ui route.</li>
+</ul>
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-12-05-uk-pins-and-map-legend-shipped"><time class="when" datetime="2026-12-05">Dec 5</time><span class="what"><b>UK pins landed on the world map and a Map &amp; Calendar Key shipped on the In-Person page<span data-arr-new-tag hidden></span></b><span class="gist">The world map is a family album now. Three UK pins landed (Glasgow [Hybrid] with the Wi-Fi icon, London, Edinburgh), Chris renamed the whole fleet to “PIR® City…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">Littlebird + Chris (co-pilots)</span></span></span></a></li><li class="chart-month" data-month="2026-11">November 2026</li><li class="star medium" data-month="2026-11" data-priority="P2-medium" data-search="original gsr minutes filed; sponsorship &amp; co-travel grows to two pages <div class=&quot;tldr&quot;><i class=&quot;ph ph-scroll&quot;></i> <strong>tl;dr:</strong> karyn s's original november 21 gsr minutes pdf is now on the asset shelf and byte-verified live, closing the source-care correction. sponsorship &amp;amp; co-travel becomes a two-page handout: page 2 restores the 2021 guidance on sponsorship verbatim with its cc by-nc-nd 4.0 credit, merged to main as lit-com#4, and the complete suite is now 21 pages.</div>
+
+<details>
+<summary>read what shipped</summary>
+
+### original gsr minutes on the asset shelf
+
+- committed `175c2df` to `changelog-astro` main: `assets/2026-11-21-gsr-minutes-final.pdf` (449,724 bytes), approved for the public asset shelf by christopher.
+- live url fetched and verified byte-identical: sha-256 `e9512b18be11cc67b7b5f46774ebde6b3f4a50122e4e554b30342be40cf8e039`.
+- the [full-record entry](/changelog-astro-public/changelog/gsr-com/2026-11-21-gsr-november-2026-minutes-and-full-record/) asset link now resolves; the [source-care correction](/changelog-astro-public/changelog/tech-com/2026-11-22-member-materials-source-care/) is marked resolved.
+
+### sponsorship &amp;amp; co-travel, two pages
+
+- page 1 keeps the shipped one-page handout byte-for-byte; page 2 carries the 2021 &quot;guidance on sponsorship&quot; verbatim, all fifteen bullets, with the howard w. / cc by-nc-nd 4.0 source credit and a (continued) header so loose printed sheets sort correctly.
+- a canonical markdown source and a pagebreak-aware builder now live under `publications/member-materials/` in the literature-committee repository, so rebuilds reproduce the published bytes.
+- merged to main via [lit-com#4](https://github.com/psychedelicsinrecovery/literature-committee/pull/4) (merge commit `b062d24`; squash merges are disabled on that repository).
+- the complete pir&amp;reg; member materials suite is 21 pages. filenames and canonical links are unchanged, so wordpress member materials and this reading room pick up the corrected files without re-pointing. litcom may later consider condensing the handout back to one page.
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-11-24-gsr-minutes-filed-and-sponsorship-two-page"><time class="when" datetime="2026-11-24">Nov 24</time><span class="what"><b>Original GSR minutes filed; Sponsorship &amp; Co-Travel grows to two pages<span data-arr-new-tag hidden></span></b><span class="gist">Karyn S&#39;s original November 21 GSR minutes PDF is now on the asset shelf and byte-verified live, closing the source-care correction. Sponsorship &amp;amp; Co-Travel becomes…</span><span class="sub"><span class="pri medium">Medium</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher with Littlebird</span></span></span></a></li><li class="star low" data-month="2026-11" data-priority="P3-low" data-search="cutover prep: ship script, pending wordpress edits, bridge outage <div class='tldr'><strong>tl;dr:</strong> ship script and exact pending wordpress edits are staged locally; the elementor edits wait on the bridge and on the github pdfs going live first.</div>
+
+<details>
+<summary>read the status note</summary>
+
+two files landed on the workstation: <code>ship-pir-release.sh</code> in the psychedelicsinrecovery folder, which turns the release packet into reviewed branches on literature-committee and changelog-astro, and <code>wordpress/pending-elementor-cutover-2026-11-23.md</code>, which holds the exact wordpress edits: trademark-normalized titles on the member materials page, links pointed at the canonical github pdfs, the suite footnote cleaned up, and the whatsapp column reorder with a description for meetings starting now.
+
+the wordpress edits apply only after the literature-committee binaries are merged and byte-verified, so no link goes live before its file exists. the psychedelicsinrecovery.org mcp bridge went down mid-session and had not recovered by mid-afternoon; a retry is scheduled.
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-11-23-cutover-prep-and-bridge-outage"><time class="when" datetime="2026-11-23">Nov 23</time><span class="what"><b>Cutover prep: ship script, pending WordPress edits, bridge outage<span data-arr-new-tag hidden></span></b><span class="gist">Two files landed on the workstation: SHIP-PIR-RELEASE.sh in the psychedelicsinrecovery folder, which turns the release packet into reviewed branches on…</span><span class="sub"><span class="pri low">Low</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher with Littlebird</span></span></span></a></li><li class="star medium" data-month="2026-11" data-priority="P2-medium" data-search="cutover complete: member materials now github-canonical <div class='tldr'><strong>tl;dr:</strong> prs merged, public bytes verified, and the wordpress member materials page now links to the canonical github pdfs. wordpress is a doorway, not the house.</div>
+
+<details>
+<summary>read the cutover record</summary>
+
+<strong>merged.</strong> <code>literature-committee#3</code> (v3.4 print suite: 13 pdfs, markdown sources, build kit, preserved 2021 sponsorship original) and <code>changelog-astro#13</code> (rick b's readiness discussion draft, sha-256-verified, proposed-not-adopted).
+
+<strong>verified.</strong> five public pdfs byte-compared clean against the release packet (suite, cares &amp;amp; considerations, sponsorship &amp;amp; co-travel, meeting script, staying connected).
+
+<strong>cut over.</strong> the <a href=&quot;https://www.psychedelicsinrecovery.org/member-materials/&quot;>member materials</a> page now points every download at the canonical github copies: staying connected added, sponsorship &amp;amp; co-travel live with the 2021 original linked beside it, the suite footnote retired, and the visible marks normalized to psychedelics in recovery&amp;trade; throughout. the <a href=&quot;https://www.psychedelicsinrecovery.org/whatsapp/&quot;>whatsapp page</a> got its community-chat reorder and a description for meetings starting now.
+
+<strong>still open.</strong> the pages copy of the readiness draft hadn't propagated at cutover time; the 2026-11-22 source-care entry keeps its provenance link until the public copy is live and byte-verified. the community announcements and legacy chat entries show empty-number links pending invite urls.
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-11-23-cutover-complete-member-materials-github-canonical"><time class="when" datetime="2026-11-23">Nov 23</time><span class="what"><b>Cutover complete: Member Materials now GitHub-canonical<span data-arr-new-tag hidden></span></b><span class="gist"></span><span class="sub"><span class="pri medium">Medium</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher with Littlebird</span></span></span></a></li><li class="star high" data-month="2026-11" data-priority="P1-high" data-search="source care: the readiness graphic and a parking-lot review draft <div class=&quot;tldr&quot;><strong>tl;dr:</strong> rick b's original readiness graphic is available as an original-size image, explicitly proposed and not adopted. the earlier asset-custody correction is now resolved: karyn's original minutes pdf is committed to the github asset shelf and byte-verified live (november 24). a parking-lot explainer is a written committee-review draft, not policy.</div>
+
+<details>
+<summary>read the source check and next steps</summary>
+
+## the original readiness graphic
+
+[open rick b's original recovery readiness for service discussion draft](https://psychedelicsinrecovery.github.io/changelog-astro-public/assets/2026-11-21-rick-b-readiness-for-service-discussion-draft.jpeg). presented november 21, 2026; **proposed, not adopted, not approved member literature or policy**. storing a source in the media library does not adopt it or add it to the member materials page.
+
+the graphic now lives on this site's asset shelf: sha-256 `d086d3215b98a2a2694497dd18163a6ca130c81ea5b6604b6be9cecf6db6ef2d`, byte-identical to the source (1290 by 1666 pixels, 380,782 bytes). wordpress attachment 14854 retains the original upload as historical provenance; the github copy is the canonical fetch target going forward.
+
+## correction to the full-record entry - resolved november 24
+
+the november 21 [full-record entry](/changelog-astro-public/changelog/gsr-com/2026-11-21-gsr-november-2026-minutes-and-full-record/) says the original minutes pdf was filed to the asset shelf. when this correction was first written, that was premature: the pdf had not yet been committed and the asset link returned 404, and this note recorded the gap so the markdown record and the original pdf would not be confused.
+
+**delivery completed november 24, 2026:** karyn s's original pdf, untouched, is now committed to the asset shelf (commit `175c2df`, &quot;assets: original gsr minutes pdf (karyn s) - approved for public asset shelf by chris&quot;), and the [asset link](https://psychedelicsinrecovery.github.io/changelog-astro-public/assets/2026-11-21-gsr-minutes-final.pdf) is live and byte-verified: sha-256 `e9512b18be11cc67b7b5f46774ebde6b3f4a50122e4e554b30342be40cf8e039`, 449,724 bytes - identical to the preserved original. no replacement or reconstructed pdf was ever presented as karyn's original; the git-backed copy is the original bytes.
+
+## attribution and shared responsibility
+
+christopher clarified after gsr that **jess had already been made administrator of meetings happening now when he created it**. karyn's minutes remain unchanged as the meeting record; christopher's clarification is an attributed update, not a rewrite of those minutes.
+
+erin b's description of most meetings applying the same safety levels to their parking lots was a contribution to the gsr discussion, not a new fellowship-wide decision. the published safety and ethics page explicitly mentions conduct in the parking lot; the draft below distinguishes that existing source from suggestions for group conscience.
+
+## a draft for litcom to work with
+
+the working draft is stored at `library/2026-11-21-parking-lot-explainer-draft.md` in the source repository. it is **not adopted and not approved member literature**. it does not assign legal responsibility to hosts, declare parking lots outside fellowship care, or turn individual meeting remarks into policy. holiday event plans remain pending confirmation with erin b.
+
+## website work carried forward
+
+the preceding session corrected the three core documents pir registered-mark labels and five adjacent pdf-link targets on member materials, and added the november gsr-reported service openings to the tech committee page's serve section. these dated openings are a snapshot from november 21, not a permanent vacancy guarantee.
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-11-22-member-materials-source-care"><time class="when" datetime="2026-11-22">Nov 22</time><span class="what"><b>Source care: the readiness graphic and a parking-lot review draft<span data-arr-new-tag hidden></span></b><span class="gist">Rick B&#39;s original readiness graphic is available as an original-size image, explicitly proposed and not adopted. The earlier asset-custody correction is now resolved:…</span><span class="sub"><span class="pri high">High</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher with Littlebird</span></span></span></a></li><li class="star medium" data-month="2026-11" data-priority="P2-medium" data-search="the room behind the link <div class=&quot;tldr&quot;><i class=&quot;ph ph-headset&quot;></i> <strong>tl;dr:</strong> the tech committee mostly works where people cannot see it: a zoom link for ann arbor's hybrid meeting, a new zoom link for fellowship of the spirit, a corrected salt lake city listing, and three whatsapp community groups - zoom concierge for questions, meetings happening now for postings, and fellowship of the spirit for its thread. the theme underneath: techcom exists to facilitate people already doing good work and make their jobs easier.</div>
+
+<details>
+<summary>unfold the story of the room</summary>
+
+*filed for psychedelics in recovery™ – pir® from the november 21, 2026 gsr subcommittee meeting, the chair's final minutes, and the techcom thread. some techcom detail stays at the tech desk by design - this entry is the room's story, not its whole contents.*
+
+### the concierge bell rings both ways
+
+karyn's minutes record her asking that jess serve as admin of the meetings-now group, recognizing the posting she was already doing. for the record: <strong>jess was already made admin of meetings happening now when the group was created.</strong> she has done exactly this kind of stewardship in other fellowship chats for years, so the minutes' phrasing reads as recognition, not a to-do. in the room, karyn s also thanked members who post meetings there so nobody walks a lonely room alone.
+
+karyn s flagged zoom concierge for gsrs to share with their groups: a whatsapp line for anyone whose question is technical - how to share a screen, how to mute, how to chair without the tech going sideways. she asked gsrs to carry it home to the technically challenged zoomers among their members, noting that the concierge cheat sheet already prepared for the chat is there for anyone who wants it.
+
+in the supplied techcom conversation, rick b credited david k with starting fellowship of the spirit, and david welcomed a coordination space that could help if a host cannot attend. it is a simple example of continuity becoming a shared task.
+
+## from answering questions to back-end support
+
+christopher and kevin f plan to connect soon, and among the first orders of business is empowering christopher to provide the back-end support that concierge conversations sometimes escalate into - helping hosts with matters beyond questions, on call. that is coordination underway, not a staffed desk yet; it is exactly the facilitation techcom exists for, making the work of people already serving easier.
+
+christopher also comes to this from live audio and video production - an audio engineer and technician by trade - and is eager to help hybrid meetings find their footing as time unfolds. pir's convention conference gave live-streaming its first real test. the craft exists in the fellowship already; hybrid could yet be the start of something, the way the traveling gsr role was.
+
+one more invitation from christopher: the fellowship's discord continues to grow, including on-demand parking-lot rooms. around the holidays, pir has liked to run day-long parking lots - a room open for anyone who needs a meeting during a season once spent using with friends or drinking with family, whether for connection or quiet, at any point of the day. details for this year are being clarified with erin b; check current announcements before planning around it.
+
+### the quiet list
+
+the techcom thread itself stays a working room - fix logs, link checks, host coordination, the unglamorous inventory that keeps sunday morning working. that is deliberate: the fellowship trusts the desk to make sure everything works and to be there when it does not, which is its own kind of service readiness.
+
+</details>
+
+---
+
+follow the shared thread:
+
+- <a href=&quot;/changelog-astro-public/changelog/gsr-com/2026-11-21-gsr-november-2026-minutes-and-full-record/&quot;>gsr: the complete november minutes and full record</a>
+- <a href=&quot;/changelog-astro-public/changelog/gsr-com/2026-11-21-gsr-service-is-something-we-hold-together/&quot;>gsr: service is something we hold together</a>
+- <a href=&quot;/changelog-astro-public/changelog/lit-com/2026-11-21-litcom-more-voices-at-the-literature-table/&quot;>litcom: more voices at the literature table</a>
+- <a href=&quot;/changelog-astro-public/changelog/tech-com/2026-11-21-techcom-the-room-behind-the-link/&quot;>techcom: the room behind the link</a>"><a href="/changelog-astro-public/changelog/tech-com/2026-11-21-techcom-the-room-behind-the-link"><time class="when" datetime="2026-11-21">Nov 21</time><span class="what"><b>The room behind the link<span data-arr-new-tag hidden></span></b><span class="gist">The Tech Committee mostly works where people cannot see it: a Zoom link for Ann Arbor&#39;s hybrid meeting, a new Zoom link for Fellowship of the Spirit, a corrected Salt…</span><span class="sub"><span class="pri medium">Medium</span><span class="by">Tech Committee</span></span></span></a></li><li class="chart-month" data-month="2026-10">October 2026</li><li class="star medium" data-month="2026-10" data-priority="P2-medium" data-search="the pr foyer is populated: six meetings, october 2025 to may 2026 <div class=&quot;tldr&quot;><i class=&quot;ph ph-door-open&quot;></i> <strong>tl;dr:</strong> the pr committee's foyer now carries its record: six meetings unfolded, october 2025 through may 2026 - from the podcast pilot to de vine's birth on paper to the parked newsletter. the source is the committee's ai-scribed minutes, provided by christopher while anne's google doc is still pending viewer approval - a live example of why the changelog is now the canonical public record: a doc meant to be public keeps becoming invisible, and the record should not disappear with it. the [newspaper foyer](/changelog-astro-public/changelog/newspaper/) cross-links from here.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story →</summary>
+
+## what landed
+
+six entries on [the pr foyer](/changelog-astro-public/changelog/pr-com/), one meeting per entry:
+
+1. [october 11, 2025](/changelog-astro-public/changelog/pr-com/2025-10-11-pr-october-2025-meeting) - the podcast gets its runway; the [de vine news](/changelog-astro-public/changelog/newspaper/) newsletter takes its first real shape.
+2. [november 8, 2025](/changelog-astro-public/changelog/pr-com/2025-11-08-pr-november-2025-meeting) - [de vine news](/changelog-astro-public/changelog/newspaper/) is born on paper; the iceland festival fee question.
+3. [february 14, 2026](/changelog-astro-public/changelog/pr-com/2026-02-14-pr-february-2026-meeting) - integration radio episode 3; denver 2026 as ten years of pir®.
+4. [march 13, 2026](/changelog-astro-public/changelog/pr-com/2026-03-13-pr-march-2026-meeting) - a small room, big plans; reddit and shorts.
+5. [april 12, 2026](/changelog-astro-public/changelog/pr-com/2026-04-12-pr-april-2026-meeting) - the workflow rebuild; the human-touch debate.
+6. [may 9, 2026](/changelog-astro-public/changelog/pr-com/2026-05-09-pr-may-2026-meeting) - the [newspaper](/changelog-astro-public/changelog/newspaper/) parks with honesty; summer plans.
+
+## why this way
+
+- **one meeting, one entry**, sources noted, ai-scribed origins stated plainly - several of the minutes were drafted by the committee's own ai scribes, which the minutes themselves disclose.
+- **the canonical record.** anne's [google doc](https://docs.google.com/document/d/1wwsht4bpaj_i1yics56h0emaquxbbfmi/edit) is still pending viewer approval for the techcom chair's account. the doc is meant to be public yet keeps becoming invisible; the changelog carries the record so the fellowship never loses it again. when the doc is visible, its link lands on the entries.
+- **typos kept honest:** the march minutes' &quot;13 march 20269 [sic]&quot; header stays noted rather than smoothed over.
+
+## also in this pass
+
+- the election committee's entry is **backdated to june 20**, with the arc corrected: desk opened june 20, **hibernated august 23, 2026** at its last meeting, new board revealed october 17. the plaud and littlebird captures are folded into the town hall minutes as **marked adds**, verifiable against the official recap, with the [by-laws](https://www.psychedelicsinrecovery.org/by-laws/) linked where &quot;election&quot; comes up.
+- the private contacts directory gained the 2027 board's full details; here they're named the pir way (first name + last initial): **aili t**, **jaime i**, **david k**, and **rick b**, board secretary before anne, which opens the initial/founding-board table.
+- the **back-to-top buttons** on the wordpress service pages remain queued for the wordpress desk.
+
+</details>
+
+<details open>
+<summary><i class=&quot;ph ph-warning&quot;></i> an honest incident note →</summary>
+
+tonight's first pass **rewrote** the private contacts file instead of appending to it - exactly what christopher had asked not happen - and the auto-sync then carried **full names to the public mirror**, caught within the hour. what is done about it:
+
+- the **public mirror is restored** to the last good masked version ([.github commit e65f5fc](https://github.com/psychedelicsinrecovery/.github/commit/e65f5fc2f3d4227892adf89aae40f0ec3c09fbfe)).
+- the **private original is restored from history** - commit `923f70d`, the 2026-10-14 verified version - with the 2027 board and founding-board material **appended only** (commit `a832b31`). the stray metadata line from the first restore attempt was also cleaned. no full-file rewrites of this file from an agent again; append, never rewrite.
+- the minutes rule means the fumbles land here too, not just the wins.
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-10-19-pr-foyer-populated"><time class="when" datetime="2026-10-19">Oct 19</time><span class="what"><b>The PR foyer is populated: six meetings, October 2025 to May 2026<span data-arr-new-tag hidden></span></b><span class="gist">The PR Committee&#39;s foyer now carries its record: six meetings unfolded, October 2025 through May 2026 - from the podcast pilot to De Vine&#39;s birth on paper to the parked…</span><span class="sub"><span class="pri medium">Medium</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W, Littlebird</span></span></span></a></li><li class="star medium" data-month="2026-10" data-priority="P2-medium" data-search="foyers, not rows: the grid reads in columns, and the election committee finds its desk <div class=&quot;tldr&quot;><i class=&quot;ph ph-layout&quot;></i> <strong>tl;dr:</strong> chris caught the porch grid reading the wrong way: it was filled row by row, so his columns came out scrambled. fixed - the foyers now read gsr/pr/bod/intergroup down the left, litcom/publications/book/newspaper down the middle, techcom/wordpress/github/a.l.e.x. down the right, with the flyout in engagement order and &quot;committees&quot;/&quot;infrastructure&quot; categories inside it. the changelog's card page is now called the **foyers** - cards tagged, badge riding beside the icon - and the election committee's records opened on the board's foyer.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story →</summary>
+
+*part of the gsr-meeting-weekend push; the fellowship-facing records live on [the board's foyer](/changelog-astro-public/changelog/bod/).*
+
+## the grid, corrected
+
+- **column-major order** in `projects.ts`: the twelve foyers are now ordered so the three columns read exactly as chris described - left gsr, pr, bod, intergroup; middle litcom, publications, book, newspaper; right techcom, wordpress, github, a.l.e.x.
+- **tags on the foyer cards**: every card carries a &quot;committee&quot; or &quot;infrastructure desk&quot; tag pill.
+- **the badge moved up**: &quot;population of data in progress&quot; now rides beside the icon in its own head row, so it stops wrapping under the name.
+- **the flyout, in engagement order**: gsr, pr, techcom, litcom, newspaper, publications, book, bod, intergroup, wordpress, github, a.l.e.x. - via the concierge's runtime reorder.
+- **the rename**: the concierge renames any rendered &quot;committees&quot; label to **&quot;foyers&quot;** at runtime, with &quot;committees&quot; and &quot;infrastructure&quot; as the categories inside the flyout. the baked configs catch up on the next pass.
+
+## honest notes
+
+- the baked `org.js` still says &quot;committees&quot;; the rename and the engagement order are runtime for now. baking them in is queued for the fleet pass.
+- the pr committee's historical minutes are locked: the google doc denies read access to both the docs and drive paths. chris needs to share it (link-sharing or granting the account), then it unfolds like the rest.
+
+## also landed
+
+- the **election committee's records** opened on the board's foyer: the june 20 town hall unfolded in full, with mike b' plaud capture and littlebird's own meeting summary linked as captured memories. a bod subcommittee, the way sss nests in intergroup - and the by-laws' birthplace, now on the record.
+- a **2027 board table** was added to the private contacts file, alongside the old board - nobody removed, everyone recorded.
+
+</details>
+
+<details open>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> october 19 addendum →</summary>
+
+- the election committee's entry is **backdated to june 20** and retitled, per chris's correction: the desk **opened june 20** with the town hall, **hibernated august 23, 2026** at its last meeting, and the new board was revealed to the fellowship in the [october 17 gsr minutes](/changelog-astro-public/changelog/gsr-com/2026-10-17-gsr-october-2026-meeting/). the october-dated intake file is retired.
+- the **plaud and littlebird captures are folded into the town hall minutes as marked adds** - highlighted, labeled, and verifiable against the official recap - and the [by-laws](https://www.psychedelicsinrecovery.org/by-laws/) are linked where &quot;election&quot; comes up.
+- the **pr foyer is populated**: six meetings unfolded (october 2025 through may 2026) from the committee's ai-scribed minutes, provided by christopher from an rtf while anne's google doc awaits viewer approval. [the session entry](/changelog-astro-public/changelog/tech-com/2026-10-19-pr-foyer-populated) has the full list.
+- the private contacts file: tonight's rewrite is being **corrected the honest way** - the public mirror restored to the masked version, the original restored from history (`923f70d`) with the 2027 board and founding-board material appended only. the incident and the fix are on [the session entry's record](/changelog-astro-public/changelog/tech-com/2026-10-19-pr-foyer-populated).
+- the **back-to-top buttons** on the wordpress service pages remain queued for the wordpress desk.
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-10-18-foyers-grid-and-election-committee"><time class="when" datetime="2026-10-18">Oct 18</time><span class="what"><b>Foyers, not rows: the grid reads in columns, and the Election Committee finds its desk<span data-arr-new-tag hidden></span></b><span class="gist">Chris caught the porch grid reading the wrong way: it was filled row by row, so his columns came out scrambled. Fixed - the foyers now read GSR/PR/BOD/Intergroup down…</span><span class="sub"><span class="pri medium">Medium</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W, Littlebird</span></span></span></a></li><li class="star medium" data-month="2026-10" data-priority="P2-medium" data-search="techcom october report: the helpdesks, the astrolog, and a pipeline made honest <div class=&quot;tldr&quot;><i class=&quot;ph ph-wrench&quot;></i> <strong>tl;dr:</strong> techcom's monthly report to the gsr subcommittee, october 17, 2026. the a.l.e.x. helpdesks are live on discord and the web, the astrolog changelog is live as the fellowship's service record with a desk for every committee, a 24-hour publishing outage was repaired and the pipeline hardened, and techcom remains on-call via whatsapp. attendance this period: christopher, littlebird and alfred, plus ongoing collaboration with the convention, pr, gsr and board threads through whatsapp.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story →</summary>
+
+*submitted for the october 17, 2026 gsr meeting; also filed here so the record and the report are the same document.*
+
+## what we worked on
+
+- **the pir helpdesks are live.** type /techcom, /litcom, /github, /pr or /mod anywhere in discord to open a private thread with the right team; the [helpdesk portal](https://psychedelicsinrecovery.github.io/alex-desk-public/portal.html) serves non-discord members; [a.l.e.x.](https://psychedelicsinrecovery.github.io/alex-desk-public/) answers questions from pir's own pages, with sources.
+- **the astrolog changelog is live** as the fellowship's service record, with a desk for every committee, including a new gsr desk gathering minutes and reports. minutes on google drive are migrating in, retroactive entries included, with original sources kept linked.
+- **we repaired a 24-hour publishing outage** in the changelog pipeline and hardened it with a leak check so private service notes never reach the public site.
+- **the convention hub and galleries** reflect the concluded gathering, and recorded sessions are on the pir youtube channel.
+- **a lingering cdn issue** on psychedelicsinrecovery.org was traced to its root cause with our host and resolved (wpx ticket #517528).
+- **a new walkthrough** teaches any fellowship member how to contribute images to the record, no coding needed.
+
+## how to reach us
+
+techcom is on-call via whatsapp rather than hosting regular meetings: come find us in the whatsapp threads, or open a /techcom ticket. if you want to learn github service, we teach; if you already know it, we would love your hands.
+
+*related: [gsr records: intake open](/changelog-astro-public/changelog/gsr-com/2026-10-15-intake-gsr-records-open) · [the september gsr meeting](/changelog-astro-public/changelog/gsr-com/2026-09-19-gsr-september-meeting).*
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-10-17-techcom-monthly-report"><time class="when" datetime="2026-10-17">Oct 17</time><span class="what"><b>TechCom October report: the helpdesks, the AstroLog, and a pipeline made honest<span data-arr-new-tag hidden></span></b><span class="gist">TechCom&#39;s monthly report to the GSR Subcommittee, October 17, 2026. The A.L.E.X. helpdesks are live on Discord and the web, the AstroLog Changelog is live as the…</span><span class="sub"><span class="pri medium">Medium</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W with LittlebirdAI</span></span></span></a></li><li class="star medium" data-month="2026-10" data-priority="P2-medium" data-search="the day the pipeline stood back up: four landmines, one leak check, and a reworded confession <div class=&quot;tldr&quot;><i class=&quot;ph ph-wrench&quot;></i> <strong>tl;dr:</strong> for 24 hours the public site stood still while the build tripped over four small frontmatter mistakes, a naming convention, and finally one lazy commit message. this is the honest story of the outage and the repair, kept as the record asks: wrong turns included.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story →</summary>
+
+## what broke, in order
+
+1. **spaces around slashes.** four entries carried a `repo:` field with spaces around a slash (a multi-desk shorthand). the route generator reads that field as a single desk slug, so the build fell over. the fix became a rule: <b>one entry, one desk</b> - pick a primary desk, cross-link from the body.
+2. **the screenshots come home.** two screenshots living on outside hosts were moved into the record's own <code>assets/</code> folder, named for permanent ledger sorting, and a night-sky walkthrough was written to teach any fellowship member the three ways to contribute an image.
+3. **the leak check spoke for the first time.** with the routes fixed, the build finally completed - which meant the ledger leak check ran for the first time. it hunts for private commit-message text inside the public build, and it caught a commit whose subject was the single word &quot;placeholders&quot; - exactly twelve characters, the minimum it takes seriously - colliding with the public build's own legitimate use of that same word.
+4. **the reword.** commit messages cannot be edited in place, so the one commit was reworded through an interactive rebase into something distinctive. history was rewritten; every message stayed byte-identical; the needle was gone. the lesson, now standing: <b>private commit subjects should be distinctive</b> - a generic one-word subject can accidentally match public text and trip the check.
+
+## what the fellowship got out of it
+
+- a hardened pipeline with a leak check that has now proven it works.
+- native, permanent screenshots and a contributor walkthrough.
+- the final root cause of the cdn mystery from wpx system admins (ticket #517528): a leftover value from a payment suspension period had sealed the panel's front-end toggle.
+- everything published at once after a full day of silence - the whole day rose together.
+
+*written retroactively at the chair's request, so this thread's story sits in the record like every other desk's.*
+
+</details>"><a href="/changelog-astro-public/changelog/tech-com/2026-10-16-the-pipeline-stood-back-up"><time class="when" datetime="2026-10-16">Oct 16</time><span class="what"><b>The day the pipeline stood back up: four landmines, one leak check, and a reworded confession<span data-arr-new-tag hidden></span></b><span class="gist">For 24 hours the public site stood still while the build tripped over four small frontmatter mistakes, a naming convention, and finally one lazy commit message. This is…</span><span class="sub"><span class="pri medium">Medium</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W with LittlebirdAI</span></span></span></a></li><li class="chart-month" data-month="2024-07">July 2024</li><li class="star low" data-month="2024-07" data-priority="P3-low" data-search="holding steady before the launch <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> unchanged from june — the calm before the launch. this is the last of the twelve surviving documents; the story picks up again in the 2026 astrolog.</div>
+
+*original document: [google doc](https://docs.google.com/document/d/1ob4v89bamkz-dtka4mhiy2kugm5-_jr-0mckurjznxu/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+tech committee report for july, 2024
+
+this report is unchanged since last month's update in june.
+
+committee continues to communicate via email and whatsapp. we continue to answer emails coming through info@pir.org and tech@pir.org to edit meeting schedules, add new meetings and update the weekly digest mailer and answer general questions.
+
+we will soon be launching the new website after hundreds of hours of work on this project. we're excited to debut it and receive feedback. we have created a survey which will be distributed to the fellowship after which we will host an open meeting to answer questions and address common themes in the feedback we receive. details coming soon.
+
+thank you for allowing us to be of service.
+
+dave m
+tech chair
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024) — [the story of how these documents came home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2024-07-11-holding-steady-before-launch"><time class="when" datetime="2024-07-11">Jul 11</time><span class="what"><b>Holding steady before the launch<span data-arr-new-tag hidden></span></b><span class="gist">Unchanged from June — the calm before the launch. This is the last of the twelve surviving documents; the story picks up again in the 2026 AstroLog.</span><span class="sub"><span class="pri low">Low</span><span class="by">Dave M</span></span></span></a></li><li class="chart-month" data-month="2024-06">June 2024</li><li class="star low" data-month="2024-06" data-priority="P3-low" data-search="the new website readies for launch <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> hundreds of hours in, the new website is nearly ready — with a fellowship survey and an open feedback meeting planned to welcome it.</div>
+
+*original document: [google doc](https://docs.google.com/document/d/1opodzgoqqfuhvzdupuydz4zzq3exxjga-q8avyu85pq/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+tech committee report for june, 2024
+
+committee continues to communicate via email and whatsapp. we continue to answer emails coming through info@pir.org and tech@pir.org to edit meeting schedules, add new meetings and update the weekly digest mailer and answer general questions.
+
+we will soon be launching the new website after hundreds of hours of work on this project. we're excited to debut it and receive feedback. we have created a survey which will be distributed to the fellowship after which we will host an open meeting to answer questions and address common themes in the feedback we receive. details coming soon.
+
+thank you for allowing us to be of service.
+
+dave m
+tech chair
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024) — [the story of how these documents came home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2024-06-08-new-website-readies-for-launch"><time class="when" datetime="2024-06-08">Jun 8</time><span class="what"><b>The new website readies for launch<span data-arr-new-tag hidden></span></b><span class="gist">Hundreds of hours in, the new website is nearly ready — with a fellowship survey and an open feedback meeting planned to welcome it.</span><span class="sub"><span class="pri low">Low</span><span class="by">Dave M</span></span></span></a></li><li class="chart-month" data-month="2024-05">May 2024</li><li class="star low" data-month="2024-05" data-priority="P3-low" data-search="the cost of keeping meetings online <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> hosting paid through may 2025, and the full annual price of keeping the fellowship online, laid out in plain numbers: $1,559.68 across siteground, zoom, and mailchimp.</div>
+
+*original document: [google doc](https://docs.google.com/document/d/1-nfdyrssfznqy9bfzicv3gdqmoxbar-alc3ksxzorxo/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+committee continues to communicate via email and whatsapp. we continue to answer emails coming through info@pir.org and tech@pir.org to edit meeting schedules, add new meetings and update the weekly digest mailer and answer general questions.
+
+our annual website hosting has been renewed once again. it has been paid through may 6, 2025. my credit card is on file with the hosting company (siteground) and i will be seeking reimbursement.
+
+our zoom accounts will be coming up for their annual renewal next month. please find the associated cost below. since taking over the zoom meetings the tech committee has cut down on the vast majority of zoom related issues. thank you for putting your trust in us!
+
+please find the annual projected budget for the three services the fellowship utilizes to maintain meetings and our online presence:
+
+| service    | frequency | price            |
+|------------|-----------|------------------|
+| siteground | annual    | $359.88          |
+| zoom       | annual    | $299.80          |
+| mail chimp | monthly   | $900/yr - $75/mo |
+| **total**  |           | **$1,559.68**    |
+
+thank you for letting us be of service.
+
+dave m,
+tech comm chair
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024) — [the story of how these documents came home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2024-05-04-the-cost-of-keeping-meetings-online"><time class="when" datetime="2024-05-04">May 4</time><span class="what"><b>The cost of keeping meetings online<span data-arr-new-tag hidden></span></b><span class="gist">Hosting paid through May 2025, and the full annual price of keeping the fellowship online, laid out in plain numbers: $1,559.68 across SiteGround, Zoom, and Mailchimp.</span><span class="sub"><span class="pri low">Low</span><span class="by">Dave M</span></span></span></a></li><li class="chart-month" data-month="2024-04">April 2024</li><li class="star low" data-month="2024-04" data-priority="P3-low" data-search="hosting renews and budget season opens <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> hosting renewal on the horizon at $359.88, the digest mailer still growing, and next year's budget taking shape. (if that renewal number feels familiar, see [the lights came back on](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-the-lights-came-back-on/) — some stories rhyme.)</div>
+
+*original document: [google doc](https://docs.google.com/document/d/1tkeopoqizcd94hdmjhxh8cheq9_hvfm7aklb-vil-rk/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+committee continues to communicate via email and whatsapp. we continue to answer emails coming through info@pir.org (thank you prism!) and tech@pir.org to edit meeting schedules, add new meetings and update the weekly digest mailer.
+
+we are discussing other options for the digest mailer which continues to grow in size.
+
+our website hosting will renew on may 6, 2024 at a cost of $359.88
+we will submit a detailed budget for next month's ig meeting.
+
+please feel free to reach out via email tech@psychedelicsinrecovery.org if you have any questions.
+
+thank you for allowing us to be of service.
+
+dave m
+tech comm chair
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024) — [the story of how these documents came home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2024-04-13-hosting-renews-budget-season-opens"><time class="when" datetime="2024-04-13">Apr 13</time><span class="what"><b>Hosting renews and budget season opens<span data-arr-new-tag hidden></span></b><span class="gist">Hosting renewal on the horizon at $359.88, the digest mailer still growing, and next year&#39;s budget taking shape. (If that renewal number feels familiar, see the lights…</span><span class="sub"><span class="pri low">Low</span><span class="by">Dave M</span></span></span></a></li><li class="chart-month" data-month="2024-03">March 2024</li><li class="star low" data-month="2024-03" data-priority="P3-low" data-search="we will build it ourselves <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> after weighing contractor quotes, dave m and david l decide to build the redesign themselves — and the 7th tradition buttons prepare to move to pir's own accounts.</div>
+
+*original document: [google doc](https://docs.google.com/document/d/1ogcdqxvbynufuqwljzl5acqfmiocu5tjwp04wde7w6u/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+we have not met formally since the last intergroup meeting although the committee continues to communicate via email and whatsapp. we continue to answer emails coming through info@pir.org (thank you prism!) and tech@pir.org to edit meeting schedules, add new meetings and update the weekly digest mailer. as of writing this report there are no outstanding requests for assistance.
+
+after reviewing quotes for other contractors to assist with the website design, both david l and dave m came to agreement that we should attempt to do it ourselves. we have a direction forward and have begun the groundwork to integrate the tools needed for the redesign.
+
+we are in contact with erin s on the 501 committee to assist in changing over the 7th tradition buttons to the pir accounts. that should be completed soon.
+
+i continue to work on next years budget and will have it completed once we get a clear view of all costs for the new website.
+
+please feel free to reach out via email tech@psychedelicsinrecovery.org if you have any questions.
+
+thank you for allowing us to be of service.
+
+dave m
+tech comm chair
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024) — [the story of how these documents came home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2024-03-12-we-will-build-it-ourselves"><time class="when" datetime="2024-03-12">Mar 12</time><span class="what"><b>We will build it ourselves<span data-arr-new-tag hidden></span></b><span class="gist">After weighing contractor quotes, Dave M and David L decide to build the redesign themselves — and the 7th Tradition buttons prepare to move to PIR&#39;s own accounts.</span><span class="sub"><span class="pri low">Low</span><span class="by">Dave M</span></span></span></a></li><li class="chart-month" data-month="2024-02">February 2024</li><li class="star low" data-month="2024-02" data-priority="P3-low" data-search="the redesign begins behind the scenes <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> alex officially comes aboard as professional web designer; everything runs smoothly and — a rare and beautiful sentence in any service report — there are no outstanding requests.</div>
+
+*original document: [google doc](https://docs.google.com/document/d/1fg_2tae-nd2uupv9dhzhmidtag4uv9fd244vbwm-dwy/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+tech committee of pir - february intergroup report
+
+* we have enlisted the help of a professional web designer, alex, who has been able to start working on the overhaul of the front facing, and service websites.
+* everything has been working smoothly, we have not had any notable problems since my last report.
+* we continue to field requests regarding the meetings, front facing website, and service website.
+   * as of the writing of this there is no outstanding request for service.
+* i hope to have more information regarding the front facing website next month.
+
+thank you for letting us be of service.
+
+-dave m
+tech committee chair
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024) — [the story of how these documents came home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2024-02-10-redesign-begins-behind-the-scenes"><time class="when" datetime="2024-02-10">Feb 10</time><span class="what"><b>The redesign begins behind the scenes<span data-arr-new-tag hidden></span></b><span class="gist">Alex officially comes aboard as professional web designer; everything runs smoothly and — a rare and beautiful sentence in any service report — there are no outstanding…</span><span class="sub"><span class="pri low">Low</span><span class="by">Dave M</span></span></span></a></li><li class="chart-month" data-month="2024-01">January 2024</li><li class="star low" data-month="2024-01" data-priority="P3-low" data-search="meet alex — the website overhaul begins <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> an introductory call with alex, a web developer who might help with the long-dreamed front-facing website overhaul. spoiler from the future: he does, and hundreds of hours of fellowship work follow.</div>
+
+*original document: [google doc](https://docs.google.com/document/d/14m1gzpgnmdany6fd41jd3v52rdnu9qyjyrxs0pjdmkq/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+tech committee of pir - intergroup report
+last meeting of the tech committee was tuesday, january 9, 2024. we continue to answer requests to update the website, in person meetings, et cetera. at time of writing this report there are no outstanding requests.
+
+our last meeting was dedicated to an introductory call with a new contact, alex, who may be able to help us accomplish one of our long-term goals of overhauling the front facing website. please see the bullet point notes of that meeting below.
+
+* alex's background is in web development for business application and software engineering, but has made many websites like the one we are trying to create.
+* david l and dave m introduced alex to the service website, what we like and what needs to be polished.
+* we communicated to alex what our needs are, what functionality is required - aesthetically pleasing and functional blog / social media integration. import current content into newly designed templates.
+* alex believes he can accomplish most of what we need, but we may need outside help with graphic and artistic design. alex has contacts that could help with this. graphic services will require an energy exchange ($).
+* alex feels comfortable starting work on this, tech comm will provide alex with credentials to work on our server, to begin designing behind the scenes.
+* we will reconvene next week to check in on progress and see where alex may need assistance.
+
+thank you for letting us be of service.
+-dave m
+tech comm chair
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024) — [the story of how these documents came home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2024-01-10-meet-alex-overhaul-begins"><time class="when" datetime="2024-01-10">Jan 10</time><span class="what"><b>Meet Alex — the website overhaul begins<span data-arr-new-tag hidden></span></b><span class="gist">An introductory call with Alex, a web developer who might help with the long-dreamed front-facing website overhaul. Spoiler from the future: he does, and hundreds of…</span><span class="sub"><span class="pri low">Low</span><span class="by">Dave M</span></span></span></a></li><li class="chart-month" data-month="2023-12">December 2023</li><li class="star low" data-month="2023-12" data-priority="P3-low" data-search="calendar complete and a service email coming <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> a month of rest, a finished calendar page, committee pages taking shape — and the service email separation just weeks away.</div>
+
+*original document: [google doc](https://docs.google.com/document/d/1dawhff1ybpmvhath4yabkcgcsa_jpz2gsrcgebhu8cs/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+tech committee report
+intergroup for november, 2023
+chair: dave m
+
+we have taken the last month off. tech committee continues to work on service website. calendar page complete and working. still customizing committee pages.
+
+we will be moving towards a separate service email in the next couple weeks.
+
+thank you for letting us be of service.
+
+dave m,
+tech comm chair
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024) — [the story of how these documents came home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2023-12-09-calendar-complete-service-email-coming"><time class="when" datetime="2023-12-09">Dec 9</time><span class="what"><b>Calendar complete and a service email coming<span data-arr-new-tag hidden></span></b><span class="gist">A month of rest, a finished calendar page, committee pages taking shape — and the service email separation just weeks away.</span><span class="sub"><span class="pri low">Low</span><span class="by">Dave M</span></span></span></a></li><li class="chart-month" data-month="2023-11">November 2023</li><li class="star low" data-month="2023-11" data-priority="P3-low" data-search="a document database is born <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> the idea that eventually became today's astrolog: putting minutes and reports somewhere the whole fellowship can reach them, on the service website itself.</div>
+
+*original document: [google doc](https://docs.google.com/document/d/1pnys6htlujcpo37bv5whtrifm1a2qwaq739ojfdwvps/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+tech committee report
+intergroup for november, 2023
+chair: dave m
+
+tech committee has moved forward to create a document database that will be accessible to the fellowship via the service website.
+an example of this can be seen on our tech page of the website at
+http://service.psychedelicsinrecovery.org/tech-committee/ where you can see past tech comm meeting minutes and gsr reports. we hope to be able to expand this to all other committees soon.
+
+tech committee will soon be separating service meetings onto their own email. this will give more space to highlight service opportunities in pir as a whole.
+
+thank you for letting us be of service,
+dave m, tech comm chair
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024) — [the story of how these documents came home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2023-11-09-document-database-born"><time class="when" datetime="2023-11-09">Nov 9</time><span class="what"><b>A document database is born<span data-arr-new-tag hidden></span></b><span class="gist">The idea that eventually became today&#39;s AstroLog: putting minutes and reports somewhere the whole fellowship can reach them, on the service website itself.</span><span class="sub"><span class="pri low">Low</span><span class="by">Dave M</span></span></span></a></li><li class="chart-month" data-month="2023-10">October 2023</li><li class="star low" data-month="2023-10" data-priority="P3-low" data-search="the calendar lands on staging <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> four volunteers around one agenda: the service calendar goes live on staging, a crisis-lines page appears, and rick and lauren take on taming the pir inbox.</div>
+
+*original document: [google doc](https://docs.google.com/document/d/1ytzhdweglfj_pjbfddjphuhaq5ziesxwapor4cqcb60/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+tech comm 10.28.23 - 9am pacific
+
+attendance: davem, erin b, rick s, lauren d
+
+old biz -
+* website updates, service website.
+* dave m put service calendar on staging site, working well.
+new biz -
+* dave put crisis lines page on website. suggestion to add fireside project to crisis lines. dave updated page.
+* rick and lauren are going to take on organizing the existing documents inside our pir gmail account.
+* dave m is going to send out instructions to rick and lauren.
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024) — [the story of how these documents came home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2023-10-28-calendar-lands-on-staging"><time class="when" datetime="2023-10-28">Oct 28</time><span class="what"><b>The calendar lands on staging<span data-arr-new-tag hidden></span></b><span class="gist">Four volunteers around one agenda: the service calendar goes live on staging, a crisis-lines page appears, and Rick and Lauren take on taming the PIR inbox.</span><span class="sub"><span class="pri low">Low</span><span class="by">Tech Committee</span></span></span></a></li><li class="star low" data-month="2023-10" data-priority="P3-low" data-search="keeping meetings safe with host training <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> dave m's october intergroup report: hands-on zoom security training for hosts and co-hosts, steady progress on the service website, and a digest email already outgrowing its shoes.</div>
+
+*original document: [google doc](https://docs.google.com/document/d/1xbn_k-4etnleg0wplpnvzpfujqdyaonzbpt9bwxfmo0/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+ig tech report for october 2023
+
+october intergroup of pir
+chairperson: dave m.
+date of ig: 10.14.23
+
+this month the tech committee has helping meetings deal with disruptive individuals by training hosts and co-hosts how to properly secure a zoom meeting. we made ourselves available to the fellowship personally and in a chair training where we demonstrated how to operate zoom security functions.
+
+we are still working on the service website.
+
+our digest email continues to grow and is getting clipped. we are hoping to propose a new solution for disbursement of meeting list.
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024) — [the story of how these documents came home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2023-10-18-keeping-meetings-safe"><time class="when" datetime="2023-10-18">Oct 18</time><span class="what"><b>Keeping meetings safe with host training<span data-arr-new-tag hidden></span></b><span class="gist">Dave M&#39;s October Intergroup report: hands-on Zoom security training for hosts and co-hosts, steady progress on the service website, and a digest email already…</span><span class="sub"><span class="pri low">Low</span><span class="by">Dave M</span></span></span></a></li><li class="chart-month" data-month="2023-08">August 2023</li><li class="star low" data-month="2023-08" data-priority="P3-low" data-search="tech 2.0 kicks off with a new zoom link <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> the oldest document in the archive: tech 2.0's founding agenda — a fresh zoom link, a service website check-in, and a social-media to-do list. this is where the preserved record begins.</div>
+
+*original document: [google doc](https://docs.google.com/document/d/1xatxn02jf7nkqo12fqicwcc57pemeybgguw1yldh75y/view)*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the original document in full →</summary>
+
+```text
+tech 2.0 agenda/minutes
+4pm pst 8/11/23 new zoom link
+service website update:
+old biz:
+social media update: prism, clif, youtube upgrade specs? change youtube handle? googledrive redo
+new biz:
+ig statement re zoom “rules”, eg 15 min prior login, host key, outstanding mtngs (non pir owned).
+```
+
+</details>
+
+*part of the preserved tech committee archive (2023–2024). the story of how these documents came home lives in [the post that reunited them](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-10-14-canonical-documents-glow-up/).*"><a href="/changelog-astro-public/changelog/tech-com/2023-08-11-tech-20-kicks-off"><time class="when" datetime="2023-08-11">Aug 11</time><span class="what"><b>Tech 2.0 kicks off with a new Zoom link<span data-arr-new-tag hidden></span></b><span class="gist">The oldest document in the archive: Tech 2.0&#39;s founding agenda — a fresh Zoom link, a service website check-in, and a social-media to-do list. This is where the…</span><span class="sub"><span class="pri low">Low</span><span class="by">Tech Committee</span></span></span></a></li></ol><p class="empty" id="no-results" hidden>No entries match that search or filter.</p></div></section></main><footer><div class="wrap pir-foot"><div><a class="brand" href="/changelog-astro-public/" style="margin-bottom:.6rem"><img src="/changelog-astro-public/favicon.svg" alt="" width="34" height="34">AstroLog</a><span>What's shipped for Psychedelics In Recovery™, in plain language, and the write-ups behind it.</span><a class="tended" href="https://psychedelicsinrecovery.github.io/catalyst-desk-public/"><span class="cat-mark" aria-hidden="true"></span>Tended by <b>C.A.T.A.L.Y.S.T.</b>, PIR®'s helper fleet</a></div><!-- Every way around, in groups, an icon on each link (drawn by the kit from org.js: footer.groups). --><arrival-footer current="changelog"></arrival-footer></div></footer><nav class="dock" aria-label="Quick links"><div class="wrap"><span class="mark">PIR®</span><a href="https://psychedelicsinrecovery.github.io/"><i class="ph-fill ph-house" aria-hidden="true"></i><span class="lg">Entry portal</span><span class="sm">Hub</span></a><a href="/changelog-astro-public/"><i class="ph-fill ph-door-open" aria-hidden="true"></i>Porch</a><a href="/changelog-astro-public/changelog" aria-current="page"><i class="ph-fill ph-clock-counter-clockwise" aria-hidden="true"></i>Changelog</a><a href="/changelog-astro-public/library"><i class="ph-fill ph-books" aria-hidden="true"></i>Library</a><a href="/changelog-astro-public/ledger"><i class="ph-fill ph-scroll" aria-hidden="true"></i>Ledger</a><a href="/changelog-astro-public/map"><i class="ph-fill ph-map-trifold" aria-hidden="true"></i>Map</a><a href="https://discord.gg/MyprTq8w95" data-arrival-open="community"><i class="ph-fill ph-users-three" aria-hidden="true"></i>Community</a><a class="end" href="https://www.psychedelicsinrecovery.org/contact/" data-arrival-open="contact"><i class="ph-fill ph-chat-circle-text" aria-hidden="true"></i><span class="lg">Reach out</span><span class="sm">Contact</span></a></div></nav><!-- The star field (one copy, served by the hub) follows the kit's motion and cursor choices. --><script src="https://psychedelicsinrecovery.github.io/starfield.js" defer></script><script src="/alex-desk-public/assets/alex.js" defer></script><script src="/changelog-astro-public/astrolog.js" defer></script></body></html><script type="module">var e=document.getElementById(`search-input`),t=document.querySelectorAll(`.tabs button[data-priority]`),n=document.querySelectorAll(`#changelog-list .star`),r=document.querySelectorAll(`#changelog-list .chart-month`),i=document.getElementById(`no-results`),a=`all`;function o(){let t=e.value.trim().toLowerCase(),o=new Set,s=0;n.forEach(e=>{let n=(a===`all`||e.dataset.priority===a)&&(!t||(e.dataset.search??``).includes(t));e.hidden=!n,n&&(s++,o.add(e.dataset.month??``))}),r.forEach(e=>e.hidden=!o.has(e.dataset.month??``)),i.hidden=s>0,window.dispatchEvent(new Event(`scroll`))}e?.addEventListener(`input`,o),t.forEach(e=>e.addEventListener(`click`,()=>{t.forEach(e=>e.setAttribute(`aria-pressed`,`false`)),e.setAttribute(`aria-pressed`,`true`),a=e.dataset.priority??`all`,o()}));</script>

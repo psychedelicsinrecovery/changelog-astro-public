@@ -1,0 +1,978 @@
+{
+  "updated": "2026-12-12T03:27:45.668Z",
+  "entries": [
+    {
+      "title": "TL;DR gets a glow-up; In-Person page gets its Pacific-Time note; In-Person calendar import staged",
+      "date": "2026-12-06",
+      "priority": "medium",
+      "project": "Tech Com",
+      "icon": "wrench",
+      "url": "/changelog-astro-public/changelog/tech-com/2026-12-06-tldr-cta-and-inperson-calendar-staged",
+      "gist": "Small print, big invite. Every TL;DR disclosure now glows softly until opened, hovers as a pill, and says \"tap to unfold\" / \"fold\" so people know it's…"
+    },
+    {
+      "title": "Sync-public unblocked again: the priority enum bit us (P0-critical and P1-normal don't exist)",
+      "date": "2026-12-06",
+      "priority": "medium",
+      "project": "Tech Com",
+      "icon": "wrench",
+      "url": "/changelog-astro-public/changelog/tech-com/2026-12-06-sync-unblocked-priority-enum-fix",
+      "gist": "TL;DR - The public mirror froze at 11:51 AM while the source repo kept committing: every sync-public run since failed in under 32 seconds on…"
+    },
+    {
+      "title": "sync-public unblocked (unquoted YAML date), tri-colour embeds on both meeting pages, 19-series import script rev 3",
+      "date": "2026-12-06",
+      "priority": "high",
+      "project": "Tech Com",
+      "icon": "wrench",
+      "url": "/changelog-astro-public/changelog/tech-com/2026-12-06-sync-public-unblocked-and-tricolour-embeds",
+      "gist": "The pipeline is back. The sync-public failures since run 236 came down to one thing: an unquoted YAML date in the hybrid-cutover entry - date: 2026-12-05…"
+    },
+    {
+      "title": "Service-events bug FOUND and fixed: one dropped character in the base64 source; FOTS + LitCom script delivered",
+      "date": "2026-12-06",
+      "priority": "high",
+      "project": "Tech Com",
+      "icon": "wrench",
+      "url": "/changelog-astro-public/changelog/tech-com/2026-12-06-service-embed-base64-typo-fixed",
+      "gist": "TL;DR - The reason Service events never appeared on either embed was NOT cache, NOT the calendar: the base64-encoded Service calendar ID in the embed URL was…"
+    },
+    {
+      "title": "Page-cache sticky-save proof, silent widget-save failure, and the hidden Apps Script default project",
+      "date": "2026-12-06",
+      "priority": "medium",
+      "project": "Tech Com",
+      "icon": "wrench",
+      "url": "/changelog-astro-public/changelog/tech-com/2026-12-06-page-cache-sticky-save-and-hidden-default-project",
+      "gist": "TL;DR — Chris's hard refreshes kept showing old pages, and byte-level proof found why: the public meeting pages are served from a page cache whose HTML hash…"
+    }
+  ],
+  "items": [
+    {
+      "type": "ledger",
+      "t": ":Memo: docs(onboarding): Joining us in Linear, what an invited person will see",
+      "k": "ledger · Organization profile",
+      "i": "notebook",
+      "h": "https://github.com/psychedelicsinrecovery/.github/commit/b7b023c9b1c50a6bc68b0c9a87365ad1d369f2e5",
+      "d": "2026-12-11",
+      "ts": "2026-12-11T15:59:47Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Bug: fix(walkthrough): the footer carries the fellowship's own logo on a clear ground",
+      "k": "ledger · gallery",
+      "i": "wrench",
+      "h": "https://github.com/psychedelicsinrecovery/gallery/commit/1370571e16a92d5d6e2280f03efa0c8e015a2369",
+      "d": "2026-12-08",
+      "ts": "2026-12-08T15:48:34Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(profile): a constellation at the foot of the profile, one star for each repository",
+      "k": "ledger · Organization profile",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/.github/commit/483fa9ec4c214490fe7ded9047af554b28c7804e",
+      "d": "2026-12-08",
+      "ts": "2026-12-08T15:28:38Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(walkthrough): the gallery's favicon in the footer of every printed page",
+      "k": "ledger · gallery",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/gallery/commit/c89e4f1fcd042fcf60bdf9e6891622bd63e9c7fc",
+      "d": "2026-12-07",
+      "ts": "2026-12-07T20:35:41Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Memo: docs(walkthrough): how a photo reaches the gallery, as a page and a PDF",
+      "k": "ledger · gallery",
+      "i": "notebook",
+      "h": "https://github.com/psychedelicsinrecovery/gallery/commit/8c349d218af397e96d4ba3d9d199aa9a0f94b861",
+      "d": "2026-12-07",
+      "ts": "2026-12-07T19:10:55Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ████████ ██ ██████ ████ ██ ██████ ████████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:48:47Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██ ████████ ████████ ████████ ████ ██████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:42:31Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ██ ██ ██████ ████████ ██████ ██████ ██████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:42:23Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ████████ ████ ████ ████████ ████████ ██ ████████ ████████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:33:30Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████ ██████ ██ ████ ████ ██████ ████ ██████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:33:22Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ████████ ████ ██ ████ ████████ ██ ████████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:21:46Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ████████ ██ ████████ ████ ████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:05:35Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ████████ ████████ ████████ ██ ████ ██ ████ ████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:05:21Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ████████ ████████ ████████ ██ ████ ██ ████ ████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:05:14Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ████████ ████████ ████████ ██ ████ ██ ████ ████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:05:07Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ████████ ████████ ████████ ██ ████ ██ ████ ████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:04:58Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ████████ ████████ ████████ ██ ████ ██ ████ ████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:04:50Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ████████ ████████ ████████ ██ ████ ██ ████ ████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T20:04:43Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████ ████ ██ ██████ ██████ ████████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T19:22:53Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████ ████ ██ ██████ ██████ ████ ██ ██████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T19:22:36Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ██ ████████ ████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T19:10:23Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ████████ ██████ ████████ ████████ ████████ ████████ ██████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T18:54:44Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ████ ████████ ████████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T18:54:19Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ████████ ██████ ██ ████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T18:02:01Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ██ ████ ██ ████ ██████ ██████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T18:01:52Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ████████ ██ ████████ ██████ ██████ ████████ ████████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T17:46:48Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ████████ ████ ████████ ████████ ████████ ████ ████████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T17:30:32Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ██████ ████ ██████ ████ ██████ ██ ████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T16:51:08Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ████ ██████ ██ ████████ ████ ████ ████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T16:49:53Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ██████ ████████ ████████ ██████ ████████ ██████ ██████ ██",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T16:15:36Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ████████ ██████ ██████ ████████ ████████ ██████ ████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T15:52:16Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ██████ ████████ ██████ ████████ ████ ████ ██████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T14:49:50Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████ ██████ ██ ████████ ████████ ████████ ██████ ██ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T12:28:49Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ████████ ████████ ████ ██████ ████████ ██████ ██ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T07:03:34Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████ ████ ██ ████████ ██████ ████████ ████ ██████ ██",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T07:01:05Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████ ██████ ██████ ████████ ████ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T06:54:05Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████ ██████ ██████ ████████ ████ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T06:53:46Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████ ██████ ██████ ████████ ████ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T06:53:29Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████ ██████ ██████ ████████ ████ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T06:52:54Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████ ██████ ██████ ████████ ████ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T06:52:35Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████ ██████ ██████ ████████ ████ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T06:51:15Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ████ ████████ ████ ████████ ████████ ████████ ████████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T06:28:43Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ██████ ████ ████████ ████ ██████ ████████ ████████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T05:26:13Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ██████ ████ ██ ████ ██████ ████ ██████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T05:08:59Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ████████ ████ ████████ ██████ ██ ████████ ██████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T05:08:05Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ██ ████ ██████ ██████ ██████ ██ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T05:07:47Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ██████ ████ ██ ██████ ██████ ██ ████████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-06",
+      "d": "2026-12-06",
+      "ts": "2026-12-06T05:07:31Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ████ ████ ██ ████████ ████████ ██████ ████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-05",
+      "d": "2026-12-05",
+      "ts": "2026-12-06T04:25:13Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██ ████ ████████ ██ ██████ ████████ ██████ ██ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-05",
+      "d": "2026-12-05",
+      "ts": "2026-12-06T03:56:39Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ████ ████████ ████ ██ ██ ████ ██████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-05",
+      "d": "2026-12-05",
+      "ts": "2026-12-06T02:54:20Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██ ████ ██████ ██ ██████ ████ ██ ████ ██",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-05",
+      "d": "2026-12-05",
+      "ts": "2026-12-06T01:40:34Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██████ ████████ ████████ ████████ ██ ██ ████ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-05",
+      "d": "2026-12-05",
+      "ts": "2026-12-06T00:25:25Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "entry",
+      "t": "TL;DR gets a glow-up; In-Person page gets its Pacific-Time note; In-Person calendar import staged",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-tldr-cta-and-inperson-calendar-staged",
+      "d": "2026-12-06",
+      "who": "Littlebird + Chris"
+    },
+    {
+      "type": "entry",
+      "t": "Sync-public unblocked again: the priority enum bit us (P0-critical and P1-normal don't exist)",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-sync-unblocked-priority-enum-fix",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "sync-public unblocked (unquoted YAML date), tri-colour embeds on both meeting pages, 19-series import script rev 3",
+      "k": "changelog · Tech Com",
+      "i": "sparkle",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-sync-public-unblocked-and-tricolour-embeds",
+      "d": "2026-12-06",
+      "who": "Littlebird + Chris"
+    },
+    {
+      "type": "entry",
+      "t": "Service-events bug FOUND and fixed: one dropped character in the base64 source; FOTS + LitCom script delivered",
+      "k": "changelog · Tech Com",
+      "i": "sparkle",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-service-embed-base64-typo-fixed",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "Page-cache sticky-save proof, silent widget-save failure, and the hidden Apps Script default project",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-page-cache-sticky-save-and-hidden-default-project",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "P0-P4 priority scale proposed; same-day sort tiebreaker designed; chevron unification specced — handoffs placed in Mystarch and 1Obsidian",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-p0-p4-plan-and-sorting-answer",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "Notes consolidated into modals; viewport trimmed to 1000px; map disclaimer; cleanLitcomDescription delivered",
+      "k": "changelog · Tech Com",
+      "i": "sparkle",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-notes-modals-viewport-1000-map-disclaimer",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "Modal glow-up: animated CTA buttons, emoji-rich dialogs, secondary meeting-list modal, map key becomes a modal",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-modal-glow-up-animated-ctas",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "Mobile-visible unfold CTA, legend de-duplicated, calendars trimmed to 900, backfill folded into the in-person script",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-legend-dedupe-height900-backfill-script",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "In-Person import complete: all 19 series live; online page headings tamed; embeds raised to 1050px",
+      "k": "changelog · Tech Com",
+      "i": "sparkle",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-inperson-import-complete-and-online-page-tamed",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "Idle bobs everywhere + the right kit caret finally rotates (inline-element transform gotcha)",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-idle-bobs-and-caret-fix",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "FOTS moved to PIR® Special Events; four-source calendar embeds on both meeting pages",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-fots-moved-and-four-source-embeds",
+      "d": "2026-12-06",
+      "who": "Littlebird + Chris"
+    },
+    {
+      "type": "entry",
+      "t": "FOTS-green root cause found; pages flushed; one-script fix delivered for FOTS color + LitCom tracker",
+      "k": "changelog · Tech Com",
+      "i": "sparkle",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-fots-green-root-cause-and-one-script-fix",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "Emoji cherry on top: in-person event titles get city emoji + PIR®, CTAs everywhere get bounce + push",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-emoji-titles-and-cta-bounce",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "Emoji + backfill run verified: 19/19 titles crowned, 44 past events planted, weekday integrity confirmed",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-emoji-backfill-verified",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "Online page was Elementor-masked; calendar-service fixed; 19-series import script staged; sync-public failing early",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-elementor-mask-lifted-and-inperson-import-staged",
+      "d": "2026-12-06",
+      "who": "Littlebird + Chris"
+    },
+    {
+      "type": "entry",
+      "t": "Every TL;DR row gets the same chevron - the build does it, not 140 file edits",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-chevrons-unified-build-plugin",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "entry",
+      "t": "Basil & Banana embed recolor, taller calendars, GSR DST line, nightly vault sync",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-06-basil-banana-embeds-gsr-dst-line-vault-sync",
+      "d": "2026-12-06",
+      "who": "LittlebirdAI"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ██████ ██ ████████ ██████ ██ ████████ ██████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-05",
+      "d": "2026-12-05",
+      "ts": "2026-12-05T23:06:19Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ██████ ████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-05",
+      "d": "2026-12-05",
+      "ts": "2026-12-05T22:18:20Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ██ ████ ████ ██████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-05",
+      "d": "2026-12-05",
+      "ts": "2026-12-05T22:18:10Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ██████ ██████ ██████ ██ ██████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-05",
+      "d": "2026-12-05",
+      "ts": "2026-12-05T22:09:30Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████ ██████ ██ ████ ████████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-04",
+      "d": "2026-12-04",
+      "ts": "2026-12-05T00:58:25Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "entry",
+      "t": "UK pins relocated to Europe Meetings layer - Glasgow, London, Edinburgh",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-05-uk-pins-europe-layer",
+      "d": "2026-12-05",
+      "who": "Littlebird + Chris"
+    },
+    {
+      "type": "entry",
+      "t": "UK pins landed on the world map and a Map & Calendar Key shipped on the In-Person page",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-05-uk-pins-and-map-legend-shipped",
+      "d": "2026-12-05",
+      "who": "Littlebird + Chris (co-pilots)"
+    },
+    {
+      "type": "entry",
+      "t": "Santa Cruz pin placed; multi-colour calendar embeds + colour keys live on both meeting pages",
+      "k": "changelog · WordPress sites",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-12-05-santa-cruz-and-calendar-embeds",
+      "d": "2026-12-05",
+      "who": "Littlebird + Chris"
+    },
+    {
+      "type": "entry",
+      "t": "Phones ring on the map page, and the calendar family gets its colours",
+      "k": "changelog · main site + PIR gCal (zoom.main.pir@gmail.com)",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/main site + PIR gCal (zoom.main.pir@gmail.com)/2026-12-05-phone-emoji-and-calendar-family-colours",
+      "d": "2026-12-05",
+      "who": "Christopher W + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "NYC meeting lands on the public Google Calendar",
+      "k": "changelog · PIR public gCal (zoom.main.pir@gmail.com)",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/PIR public gCal (zoom.main.pir@gmail.com)/2026-12-05-nyc-bridge-within-lands-on-gcal",
+      "d": "2026-12-05",
+      "who": "Christopher W + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "In-Person page consistency pass: HQ icon honors its meeting, Nashville time fixed, timezone abbreviations unified",
+      "k": "changelog · WordPress sites",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/wordpress/2026-12-05-inperson-page-consistency-pass",
+      "d": "2026-12-05",
+      "who": "Littlebird + Chris"
+    },
+    {
+      "type": "entry",
+      "t": "In-person world-map audit: one stale pin found, five more suspects, and a multi-colour calendar idea",
+      "k": "changelog · PIR In-Person Global Map (Google My Maps) + main site",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/PIR In-Person Global Map (Google My Maps) + main site/2026-12-05-in-person-map-audit-and-multicolour-gcal",
+      "d": "2026-12-05",
+      "who": "Christopher W + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "Hybrid calendar cutover completed and My Maps NYC pin rebuilt in the editor",
+      "k": "changelog · changelog-astro",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/changelog-astro/2026-12-05-hybrid-cutover-and-mymaps-nyc-pin-rebuilt",
+      "d": "2026-12-05",
+      "who": "Littlebird + Chris"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ████████ ████ ████████ ██ ████ ██████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-04",
+      "d": "2026-12-04",
+      "ts": "2026-12-04T23:08:27Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ████████ ████████ ██ ██ ██████ ██ ████ ██ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-03",
+      "d": "2026-12-03",
+      "ts": "2026-12-04T01:37:21Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "entry",
+      "t": "Patrick publishes his number: NYC meeting gets its contact line",
+      "k": "changelog · main site",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/main site/2026-12-04-patrick-contact-line-added",
+      "d": "2026-12-04",
+      "who": "Christopher W + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "NYC meeting name confirmed: The Bridge Within it is",
+      "k": "changelog · main site",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/main site/2026-12-04-bridge-within-name-confirmed",
+      "d": "2026-12-04",
+      "who": "Christopher W + Littlebird"
+    },
+    {
+      "type": "ledger",
+      "t": ":Recycle: refactor(circle): an empty room describes itself, and the script's notes read plainly",
+      "k": "ledger · gallery",
+      "i": "notebook",
+      "h": "https://github.com/psychedelicsinrecovery/gallery/commit/2f0ffc647a233aa7e3dde589ba56a02f3fdf35b3",
+      "d": "2026-12-03",
+      "ts": "2026-12-03T07:26:36Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "entry",
+      "t": "NYC meeting finds a new home: A Bridge to Self at the Innermost Clinic",
+      "k": "changelog · main site",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/main site/2026-12-03-nyc-bridge-to-self-new-home",
+      "d": "2026-12-03",
+      "who": "Christopher W + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "Step Study calendar link: email click-tracker scrubbed",
+      "k": "changelog · zoom.main.pir calendar",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/zoom.main.pir calendar/2026-12-02-step-study-calendar-tracker-link-scrubbed",
+      "d": "2026-12-02",
+      "who": "Christopher W + Littlebird"
+    },
+    {
+      "type": "doc",
+      "t": "Member materials: canonical reference catalogue",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/member-materials",
+      "d": "2026-11-23"
+    },
+    {
+      "type": "doc",
+      "t": "How Staying Connected took shape",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/2026-11-21-parking-lot-explainer-draft",
+      "d": "2026-11-22"
+    },
+    {
+      "type": "doc",
+      "t": "Contacts - who is who in this story",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/contacts",
+      "d": "2026-10-15"
+    },
+    {
+      "type": "doc",
+      "t": "The resource shelf",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/resources-the-resource-shelf",
+      "d": "2026-10-15"
+    },
+    {
+      "type": "doc",
+      "t": "Why the site got slow (and why it wasn't Claude, Littlebird, or AI)",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/why-the-site-was-slow-and-it-wasnt-ai",
+      "d": "2026-10-08"
+    },
+    {
+      "type": "doc",
+      "t": "PIR's email setup, explained for volunteers",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/email-and-domain-basics",
+      "d": "2026-10-04"
+    },
+    {
+      "type": "doc",
+      "t": "How A.L.E.X. works (and why it's built this way)",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/how-alex-works",
+      "d": "2026-10-04"
+    }
+  ]
+}
