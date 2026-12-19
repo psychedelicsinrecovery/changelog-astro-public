@@ -1,0 +1,247 @@
+<!DOCTYPE html><html lang="en" data-arrival-site="astrolog"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Convention site — Changelog</title><meta name="description" content="What's shipped for The Convention site, in plain language."><meta name="theme-color" content="#06050e"><link rel="icon" href="/changelog-astro-public/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/changelog-astro-public/favicon.png"><link rel="alternate" type="application/rss+xml" title="PIR® AstroLog changelog" href="https://psychedelicsinrecovery.github.io/changelog-astro-public/rss.xml"><!-- Link previews (Discord, WhatsApp, iMessage, Telegram…): every URL absolute, a real JPEG. --><link rel="canonical" href="https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/convention-astro"><meta property="og:site_name" content="PIR® AstroLog"><meta property="og:type" content="website"><meta property="og:url" content="https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/convention-astro"><meta property="og:title" content="The Convention site — Changelog"><meta property="og:description" content="What's shipped for The Convention site, in plain language."><meta property="og:image" content="https://psychedelicsinrecovery.github.io/changelog-astro-public/og/page/porch.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The PIR® AstroLog's porch: what's shipped, and how it works, over a patch of night sky."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The Convention site — Changelog"><meta name="twitter:description" content="What's shipped for The Convention site, in plain language."><meta name="twitter:image" content="https://psychedelicsinrecovery.github.io/changelog-astro-public/og/page/porch.jpg"><meta name="twitter:image:alt" content="The PIR® AstroLog's porch: what's shipped, and how it works, over a patch of night sky."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"><!-- PIR's arrival kit, served from the hub. Load order matters: kit CSS, PIR's kit CSS, then the
+         design system and this site's layer. The scripts stay in <head> (not deferred) so the
+         visitor's light, motion and contrast apply before first paint. --><link rel="stylesheet" href="https://psychedelicsinrecovery.github.io/arrival/arrival.css"><link rel="stylesheet" href="https://psychedelicsinrecovery.github.io/arrival/org.css"><!-- The cookie in the corner (my-template patterns/the-cookie 1.1): what these pages keep on this device. --><link rel="stylesheet" href="/changelog-astro-public/cookie/cookie.css"><script src="https://psychedelicsinrecovery.github.io/arrival/org.js"></script><script src="https://psychedelicsinrecovery.github.io/arrival/arrival.js"></script><link rel="stylesheet" href="/alex-desk-public/assets/alex.css"><link rel="stylesheet" href="/changelog-astro-public/astrolog.css"></head><body class><a class="skip" href="#main">Skip to content</a><div class="progress" aria-hidden="true"></div><canvas id="starfield-canvas" aria-hidden="true"></canvas><!-- One row at every width: the brand, the kit's navbar (from org.js: it folds into "More", then
+         into a Menu button below 1100px, rather than wrapping) and the kit's tools. --><header class="top"><div class="wrap"><a class="brand" href="/changelog-astro-public/" aria-label="PIR® AstroLog, porch"><img src="/changelog-astro-public/favicon.svg" alt="" width="34" height="34"><span class="arr-brand-text"><span class="word">AstroLog</span> <small>PIR®</small></span></a><arrival-nav current="changelog"></arrival-nav><arrival-controls></arrival-controls></div></header><main id="main"><div class="wrap page-head" style="max-width:860px"><a class="crumb" href="/changelog-astro-public/changelog"><i class="ph-fill ph-arrow-left" aria-hidden="true"></i>All projects</a><h1><i class="ph-fill ph-confetti title-ic" aria-hidden="true"></i> The Convention site</h1><p class="lede">The Convention&#39;s home on GitHub.</p><div class="stats"><span><b>8</b> entries</span></div><div class="desk-cta" style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:.55rem;align-items:center"><a href="https://psychedelicsinrecovery.github.io/alex-desk-public/#desks" style="display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1.05rem;border-radius:999px;background:var(--surface-muted);color:var(--heading);font-weight:600;border:1px solid var(--line-strong);text-decoration:none"><i class="ph-fill ph-ticket" aria-hidden="true"></i> Every helpdesk</a></div></div><section class="band" style="padding-top:.5rem;padding-bottom:4.5rem" aria-label="The Convention site entries"><div class="wrap" style="max-width:860px"><div class="controls"><label class="searchbar"><i class="ph-fill ph-magnifying-glass" aria-hidden="true"></i><input type="search" id="search-input" placeholder="Search entries" aria-label="Search changelog entries"></label><div class="tabs" role="group" aria-label="Filter by priority"><button type="button" data-priority="all" aria-pressed="true">All</button><button type="button" data-priority="P0-critical" aria-pressed="false">Critical</button><button type="button" data-priority="P1-high" aria-pressed="false">High</button><button type="button" data-priority="P2-medium" aria-pressed="false">Medium</button><button type="button" data-priority="P3-low" aria-pressed="false">Low</button><button type="button" data-priority="P4-normal" aria-pressed="false">Normal</button></div></div><ol class="chart" id="changelog-list"><li class="chart-month" data-month="2026-12">December 2026</li><li class="star high" data-month="2026-12" data-priority="P1-high" data-search="the convention's album reads right <div class=&quot;tldr&quot;><i class=&quot;ph ph-frame-corners&quot;></i> <span><strong>tl;dr:</strong> on the convention site, a photograph opened in the viewer now shows whole and at full light, not as a dark box. the album's old host is no longer named on pir's pages, and the convention's gallery page says plainly that it is a preview, with one way to the full album.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **the viewer, at full light:** a style shared with another of pir's pages dimmed the convention viewer's frame and
+  squeezed the picture into a narrow dark sliver. the frame has a name of its own now, and the picture shows whole.
+  the viewer's top line, with the count, download and close, is no longer hidden under the site's header.
+- **no outside host named:** the album service that held the photos for a while is no longer named or linked on the
+  gallery or on the convention site. where a sentence tells where the pictures came from, it now says &quot;the album its
+  keeper first shared&quot;.
+- **one way to the full album:** the convention site's gallery page is a preview, kept beside the convention's story.
+  one &quot;see the full album&quot; button leads to the album's own page in the gallery. both read the same list of photos, so
+  they always agree, and the preview, like the gallery, shows a picture only with its recorded yes.
+- **who to ask:** the consent note on the convention's gallery page names no one now. it gives the same ways to ask
+  for a picture to come down as the gallery does: `/techcom` in pir®'s discord, an issue on the gallery, or a trusted
+  servant.
+- **the album's story:** [the convention's photographs come home](https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/gallery/2026-12-17-the-convention-photographs-come-home/)
+  now tells it whole: the yes, where the pictures came from, what was done to them, what was left out and why, and
+  how to take one down or add your own.
+
+## where to see it
+
+- [the convention's gallery page](https://psychedelicsinrecovery.github.io/convention-astro/gallery)
+- [the full album](https://psychedelicsinrecovery.github.io/gallery/?album=convention-2026)
+
+</details>"><a href="/changelog-astro-public/changelog/convention-astro/2026-12-18-the-convention-album-reads-right"><time class="when" datetime="2026-12-18">Dec 18</time><span class="what"><b>The convention&#39;s album reads right<span data-arr-new-tag hidden></span></b><span class="gist">On the convention site, a photograph opened in the viewer now shows whole and at full light, not as a dark box. The album&#39;s old host is no longer named on PIR&#39;s pages,…</span><span class="sub"><span class="pri high">High</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher with Alfred</span></span></span></a></li><li class="chart-month" data-month="2026-10">October 2026</li><li class="star high" data-month="2026-10" data-priority="P1-high" data-search="the neighborhood nav, a hero unmasked, and the flyout set free <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> christopher's second feedback round of the day, all shipped: marquees become full carousels with arrows, page dots and a counter; a scroll cue bows at the bottom of every hero and fades on scroll; the progress line moved to the navbar's bottom edge; &quot;click me 1st&quot; became &quot;neighborhood nav&quot;; the left-offset hero was unmasked (a.l.e.x. had claimed .hero as a two-column grid); the kit's more-panel flyouts were invisible because the panel's own overflow clipped them; the convention gallery gained clickable albums and a david-amaringo-style lightbox; and every pill row centers.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story →</summary>
+
+## 🧭 the hero was never off-center by accident
+
+a cssom autopsy finally named the culprit: a.l.e.x. styles `.hero` as its own two-column grid — so every convention hero text sat in a narrow left column while the right column held stars. the fix is one line in the new `convention-extras.css`: the hero is a plain centered block again. the extras layer exists so this round's overrides cascade cleanly after chrome instead of rewriting a 13kb stylesheet by hand (transcribing large files by eye is how placeholder pushes happen; the layer also makes the next fix a one-liner).
+
+## 🖱️ marquees grow controls
+
+all marquees on the gallery suite and the convention site now carry arrows, page dots, and a counter — draggable, wheel-scrubbable, dots jump, arrows page, and the little counter always knows where you are.
+
+## 🕯️ the flyout that wasn't there
+
+the kit's more panel gained category flyouts yesterday; today the children were invisible. cause found: the panel's own `overflow-y: auto` (added when the desks landed) clipped anything positioned outside its box — which is exactly where the flyouts live by design. the inner scroll wrapper already owned list scrolling, so the panel let go (`overflow: visible`) and the fly rose above the sticky header. fixed in the hub's `arrival/more-tree.css`.
+
+## 🖼️ choose an album, open the lightbox
+
+the convention gallery page restructured: the marquee lives inside the hero, every tile opens the lightbox (large image, arrows, caption, download, escape closes) in the david-amaringo style, and a new choose-an-album band reads the fellowship's own photos.json — albums with photos open the lightbox; albums still gathering point to pixieset or the walkthrough.
+
+## 📸 the two large gallery pages
+
+the gallery index and walkthrough (44kb and 27kb) got the same round — neighborhood nav, progress-in-header, cues, carousel controls, centered pills — but went out as download links for christopher's terminal instead of a chat-transcribed push, after yesterday's placeholder lesson. real content, handed over whole.
+
+*one line of css unmasked a day of misalignment. the record keeps it so the next hero starts honest.*
+
+</details>"><a href="/changelog-astro-public/changelog/convention-astro/2026-10-16-the-neighborhood-nav-and-the-flyout-set-free"><time class="when" datetime="2026-10-16">Oct 16</time><span class="what"><b>The neighborhood nav, a hero unmasked, and the flyout set free<span data-arr-new-tag hidden></span></b><span class="gist">Christopher&#39;s second feedback round of the day, all shipped: marquees become full carousels with arrows, page dots and a counter; a scroll cue bows at the bottom of…</span><span class="sub"><span class="pri high">High</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W</span></span></span></a></li><li class="star high" data-month="2026-10" data-priority="P1-high" data-search="the kit lands on the gallery, and the marquee learns to be held <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> christopher's feedback round on the gallery suite came back with a dozen fixes, and all of them shipped: the arrival kit finally renders on the gallery index and its footer on the walkthrough, the brand dropdowns pulse with a &quot;click me 1st&quot; hint, both marquees are now draggable with the mouse, the text marquee is back beside the image one, album chips became real buttons, the convention site cta stands out, the terminal walkthrough got its jump link, and the convention pages gained the same dropdown plus a progress line that starts at zero. also owned honestly: one push went out as a placeholder and was restored within the hour.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story →</summary>
+
+## 🔍 fresh eyes beat stale cache
+
+the round began with a mystery: heroes &quot;not centered&quot; and hero buttons &quot;blacked out&quot; on the convention pages, while the css clearly said otherwise. a headless browser with a cold cache rendered the truth: heroes centered, buttons bright gradient, kit fully loaded. safari had crashed mid-purge while emptying the xdn cache, leaving the browser holding old html against new css. lesson repeated: when a page looks half-old and half-new, suspect the cache before the code.
+
+three real bugs were found by the same cold render:
+
+1. **the convention gallery's marquee tiles 404'd** - the placeholder svgs lived only in the gallery repo. the tiles now load from the gallery's live copies: one source of truth, no duplicate assets.
+2. **the gallery index loaded zero arrival scripts** - the pulsing dropdown was there, but the nav never rendered. `org.js` + `arrival.js` now load, and the kit appears for the first time on the index.
+3. **the walkthrough loaded `arrival.js` without `org.js`** - the custom elements never upgraded, which is why the arrival footer was missing. fixed, and the reach-out button moved out of the send-it-in card to sit centered under the three paths.
+
+## 🖱️ marquees you can hold
+
+per christopher's ask, every marquee - the image tiles, the resurrected text marquee, and the convention gallery's - is now draggable with the mouse and scrubbable with the wheel, pausing while you hold it. the text marquee returns to sit beside the image one: moments in pictures, moments in words.
+
+## 🧭 the dropdown draws you in
+
+the brand dropdowns on all gallery pages and now all convention pages pulse gently with a &quot;click me 1st&quot; chip that fades after the first open - drawing visitors toward the compilation suite once the arrival kit lands. the &quot;add your photos&quot; header cta came off the gallery pages (the walkthrough keeps its own links), and the &quot;see the albums&quot; cta came off the walkthrough header.
+
+## 📸 the honest part
+
+the gallery index update first went out as a **placeholder push** - head only, no body - repeating the exact failure mode this log documented yesterday. it was caught on the very next verification step and the complete page was restored within the hour. rule holds: real content in hand before any push, no exceptions.
+
+## 📝 still on the bench
+
+two wordpress convention-hub edits are staged and waiting (the connector's off today): the heading breaking as *&quot;the inaugural pir® convention has concluded / thank you for gathering with us!&quot;* with no trailing periods, and the teaser's second line linking **github gallery** and **jump to the convention compilation**. the social-card jpgs from `tools/make_cards.py` are still waiting for their commit-and-push on christopher's machine.
+
+*the gallery now tends its own visitors - and admits its own mistakes. that's what a record is for.*
+
+</details>"><a href="/changelog-astro-public/changelog/convention-astro/2026-10-16-the-kit-lands-on-the-gallery"><time class="when" datetime="2026-10-16">Oct 16</time><span class="what"><b>The kit lands on the gallery, and the marquee learns to be held<span data-arr-new-tag hidden></span></b><span class="gist">Christopher&#39;s feedback round on the gallery suite came back with a dozen fixes, and all of them shipped: the arrival kit finally renders on the gallery index AND its…</span><span class="sub"><span class="pri high">High</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W</span></span></span></a></li><li class="star high" data-month="2026-10" data-priority="P1-high" data-search="the gallery wall, the album switcher, and the lightbox that hid in plain sight <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> round three, same day. the stray &quot;download button&quot; at the page bottom turned out to be the lightbox itself: its css was scoped to .pir-conv but the overlay lives outside it, so it rendered as an unstyled stub while silently locking the scroll. unscoped, it works. the convention gallery hero became a gallery wall - framed, tilted tiles with a warm spotlight and a live &quot;photos gathered&quot; chip - and clicking a tile now hands you to its album: choose-an-album is a real switcher (a tab per album, ready for the convention's many albums; a stage that previews the selected album as thumbnails; thumbnails open the lightbox). about fits one row; anchor jumps stop short of the navbar; the walkthrough's consent note moved beside the reach-out; the main gallery kept &quot;click me 1st&quot; a little longer.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story →</summary>
+
+## 🕯️ the lightbox was there all along
+
+christopher reported the lightbox &quot;not rendering, but something is running because page scroll stops&quot; - and a download button sitting weirdly at the bottom of the page. both were the same bug: the overlay's css said `.pir-conv .conv-lb`, but the overlay's div lives outside `.pir-conv`. the selector never matched, so the overlay rendered as a plain block at the page bottom (its top bar: count, download, close - the mystery button), while the javascript happily added the .open class and locked body scroll. one unscope fixed both.
+
+## 🖼️ the gallery wall
+
+the convention gallery hero now hangs its marquee tiles like framed prints - white mats, alternating tilt, a warm spotlight - and carries a wall-chip that reads the manifest: &quot;1 album gathering - the first photo could be yours&quot;. clicking a tile hands you to its album below.
+
+## 🗂️ the album switcher
+
+choose-an-album is no longer a static grid. it is a tab per album (the inaugural convention will have more than one - the design waits for them), a stage that previews the selected album as a thumbnail grid, and thumbnails that open the lightbox. albums still gathering show their pixieset and walkthrough paths. a frontmatter-const gotcha (is:inline scripts cannot see manifest) briefly broke the whole thing; the url is inline in the script now.
+
+## 🧹 the small repairs
+
+- anchor jumps get scroll-padding-top: titles no longer hide under the fixed navbar.
+- the kit footer's four groups (explore, helpers, get involved, about) fit one row: the 11.5rem grid minimum was wrapping about at wide views.
+- the scroll cue lifts above the bottom dock, and on the gallery hero sits inline above the marquee.
+- marquee pagination math is honest: pages = floor((track width - viewport)/viewport) + 1, not round(width/viewport).
+- walkthrough: &quot;see the albums&quot; and &quot;the repository&quot; buttons centered; the photo-consent note now sits directly under &quot;not sure which path fits?&quot;; the walkthrough button inherits the convention cta's glow, and the convention button adds a bounce.
+- main gallery: pills centered, manifest fetch retries once, and the empty state explains itself when viewed locally (file:// cannot fetch the manifest - open the live gallery instead).
+- &quot;click me 1st&quot; stays on the main gallery pages a little longer while visitors learn the two sites apart; the convention site keeps &quot;neighborhood nav&quot;.
+
+*the record of the git dance: christopher's gallery commit landed clean but was rejected for push (the remote had moved); the rescue is reset-hard to origin, re-curl the corrected files, commit, push. the convention-astro social-card commit just needs pull --rebase first.*
+
+</details>"><a href="/changelog-astro-public/changelog/convention-astro/2026-10-16-the-gallery-wall-and-the-album-switcher"><time class="when" datetime="2026-10-16">Oct 16</time><span class="what"><b>The gallery wall, the album switcher, and the lightbox that hid in plain sight<span data-arr-new-tag hidden></span></b><span class="gist">Round three, same day. The stray &quot;download button&quot; at the page bottom turned out to be the lightbox itself: its CSS was scoped to .pir-conv but the overlay lives…</span><span class="sub"><span class="pri high">High</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W</span></span></span></a></li><li class="star medium" data-month="2026-10" data-priority="P2-medium" data-search="the canvas that ate the page - a debugging story with a headless browser <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> the convention site looked &quot;blank - only background&quot; even with correct deploys. the culprit: the starfield canvas rendered as a static 900px-tall block above the page, pushing all content below the fold. diagnosed with a headless browser, fixed with one css rule, verified the same way.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story →</summary>
+
+## 🕵️ the symptom that lied
+
+the page showed background and nothing else - through force refresh, incognito, everything. but the html had all the content, and every deploy succeeded. two tempting wrong theories fell along the way: first a styling-token collision (real, but only made text hard to read), then a splash-screen gate (innocent).
+
+## 🔬 ground truth beats guessing
+
+instead of guessing again, the page was rendered in a headless browser and measured: the h1 was present, visible, fully opaque... at y = 1147px, 250 pixels below the viewport. measuring the body's children found the culprit instantly: <code>#starfield-canvas</code>, position <em>static</em>, 900px tall - the night sky was the first 900px of the document flow, and the whole page lived under the fold. the gallery never had this bug because its own style block fixes the canvas; the convention's styles were all scoped under <code>.pir-conv</code>, and the canvas sits outside that wrapper - so the fix never reached it.
+
+the fix: <code>convention-chrome.css</code> - <code>position: fixed</code> for the canvas, plus unscoped rules for the header, footer and dock (they live outside the wrapper too). verified the same way it was diagnosed: canvas fixed at zero, h1 in view, the full kit nav rendering, dock and footer in place, zero console errors.
+
+## 🧰 also in this batch
+
+- **make_cards.py** now finds fonts per platform (macos/windows/linux) instead of hard-coded linux paths - christopher's run on the imac crashed on a missing dejavu font; it now degrades gracefully.
+- the **gallery** grew its suite chrome: the kit's icon-based <code>arrival-footer</code>, and an infinite looping marquee of &quot;moments the albums will hold&quot; (opening ceremony, candlelight meetings, the first hug in person) as placeholders until the photos land.
+- the **walkthrough** gained a browser-only path: uploading, captioning and publishing photos entirely through github's web interface - no terminal, with a copy-paste manifest snippet.
+- branch protection rulesets are active on both new repos.
+
+*measure, don't squint - the browser will tell you the truth.*
+
+</details>"><a href="/changelog-astro-public/changelog/convention-astro/2026-10-15-the-canvas-that-ate-the-page"><time class="when" datetime="2026-10-15">Oct 15</time><span class="what"><b>The canvas that ate the page - a debugging story with a headless browser<span data-arr-new-tag hidden></span></b><span class="gist">The Convention site looked &quot;blank - only background&quot; even with correct deploys. The culprit: the starfield canvas rendered as a static 900px-tall block ABOVE the page,…</span><span class="sub"><span class="pri medium">Medium</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W</span></span></span></a></li><li class="star high" data-month="2026-10" data-priority="P1-high" data-search="feedback round: the marquee lands on the convention gallery, the walkthrough meets the kit, the drive id rises from the dead <div class=&quot;tldr&quot;><i class=&quot;ph ph-magnifying-glass&quot;></i> <strong>tl;dr:</strong> chris's afternoon feedback, addressed in full. the big catch: the drive folder was never dead — our pages carried a typo'd folder id; the real one works. the illustrated marquee moved to the convention gallery page, the walkthrough finally loads the arrival kit, the gallery header became a dropdown of gallery pages, trusted-servant buttons now fire the reach-out modal, and the wp home speaks in the past tense about denver while pointing at the temporary pixieset gallery and the growing github one.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> what changed →</summary>
+
+## 🔑 the drive folder was never dead (the lesson of the day)
+
+- the pages carried `1zul1fhkdlwjlkrthzftocefofl-pitu` — a typo'd folder id that 404s. the real folder is `1zul1fhkdiwjlkrthzfftocefofl-pitu`, and it answers 200. the send-it-in path now uses the real link everywhere, **and** the drive upload sits beside the trusted-servant buttons on the gallery index, walkthrough, and convention gallery.
+
+## 🖼️ convention gallery page (convention-astro, f6e3e36)
+
+- the illustrated tile marquee now lives on the convention gallery page — compact hero above it (`.hero.compact`), so the intro doesn't loom over the tiles.
+- the six svg tiles serve from this repo's `assets/placeholders/` with absolute paths.
+- `base.astro`: css links cache-busted with `?v=2` — the &quot;heroes not centered&quot; report was stale `convention-chrome.css` in a cache (the css was live at origin). also: the `.progress` scroll indicator was styled but never wired; a small script now drives it. the footer gained an explicit **pir®'s entry portal on github** link.
+
+## 🧭 the gallery site (gallery, 0413f0f + fcdae07)
+
+- the header brand is now a **dropdown of every gallery-and-asset page**: the albums, the walkthrough, the temporary pixieset album, the convention gallery and site, and the shared drive folder — with an &quot;add your photos&quot; cta beside it. entry-portal access stays in the footer (and the two active footers stay: the custom block + the kit's `arrival-footer`).
+- &quot;send them to a trusted servant&quot; now fires the kit's **reach-out modal** (`data-arrival-open=&quot;contact&quot;`), with a separate drive upload button.
+- the albums section got professional polish: icon chips, count pills, refined featured glow.
+- the walkthrough's mystery solved: it loaded starfield.js but **never arrival.js** — that's why its navbar was missing. fixed; it carries the full kit, the same header dropdown, and the scroll-progress line.
+
+## 🏠 wordpress
+
+- **home (9572):** the hero now speaks accurately — &quot;the inaugural pir® convention has concluded — thank you for gathering with us!&quot;, with galleries being populated and a stay-tuned note for the next. the teaser is two lines: a temporary pixieset gallery is serving at gallery.psychedelicsinrecovery.org while the photos settle, and the fellowship's own github gallery is taking shape — come see it grow.
+- **convention-hub (14756):** the photo gallery and story cards wear the gold-bordered teaser treatment (violet gradient, hairline gold border), and the photo gallery card's copy now points at both the temporary pixieset album and the growing github gallery.
+
+## 📝 standing rule, restated
+
+every pir session — existing or future — keeps minutes in this astrolog. including infrastructure builds. this file is the public record of that work.
+
+## 🧩 notes for the next pair of hands
+
+- a stale **css file** can make a shipped change look unshipped — cache-bust with a version query rather than trusting the cdn.
+- a styled-but-unwired scroll indicator fooled us for a week; style and wiring belong in the same commit.
+- when a &quot;dead&quot; link is reported, diff the id character by character before assuming the resource is gone — this one was a single-letter typo with a working twin.
+
+</details>"><a href="/changelog-astro-public/changelog/convention-astro/2026-10-15-gallery-pages-and-modal-fixes"><time class="when" datetime="2026-10-15">Oct 15</time><span class="what"><b>Feedback round: the marquee lands on the Convention gallery, the walkthrough meets the kit, the Drive ID rises from the dead<span data-arr-new-tag hidden></span></b><span class="gist">Chris&#39;s afternoon feedback, addressed in full. The big catch: the Drive folder was never dead — our pages carried a typo&#39;d folder ID; the real one works. The…</span><span class="sub"><span class="pri high">High</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W with LittlebirdAI</span></span></span></a></li><li class="star high" data-month="2026-10" data-priority="P1-high" data-search="convention hub night-sky restyle; home cta repointed; mcp is back <div class=&quot;tldr&quot;><i class=&quot;ph ph-paint-roller&quot;></i> <strong>tl;dr:</strong> the wordpress mcp came back and the queued styling work landed: the convention hub page now wears the night sky layout (hero, pills, six-card grid, closing section), the home page's &quot;view the announcement&quot; button points to /convention-hub/, and a galleries-propagating teaser sits under it.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> what changed →</summary>
+
+## 🖥️ the convention hub page (id 14756)
+
+the plain bullets became a night sky:
+
+- **container** carries the deep-space gradient (#0b0918 → #06050e), centered column, 1180px wide.
+- **hero**: gold kicker pill (&quot;the gatherings of psychedelics in recovery™ – pir®&quot;), the convention hub heading, lede, and three info pills (dates, place, in-person &amp; streamed).
+- **two pill buttons**: a violet→gold gradient &quot;see the 2026 schedule &amp; program&quot;, and an outlined &quot;browse the photo gallery&quot; — now pointing at the fellowship's own gallery (psychedelicsinrecovery.github.io/gallery).
+- **a six-card grid**: schedule &amp; program · live stream · photo gallery · the story (github site) · events calendar · get involved (convention committee + 7th tradition). dark panels, 18px radius, gold links.
+- **closing section**: past &amp; upcoming gatherings plus the photo-consent note.
+
+## 🏠 the home page (id 9572)
+
+- &quot;view the announcement&quot; now opens **/convention-hub/**.
+- beneath it, a quiet italic teaser: the photo galleries are propagating to their new fellowship-owned home at gallery.psychedelicsinrecovery.org.
+
+## 🧩 notes for the next pair of hands
+
+- the emcp mcp was down all morning; a re-ping restored it. when it's down, queue the exact element ids and settings — the reconnection is quick.
+- **parallel writes to one wordpress document race and clobber each other** (three of six card containers were lost and had to be re-added). write sequentially to a single page; batch across pages only.
+- headings are lowercased by the astra theme's global css — inline `text-transform:none` keeps night sky casing.
+- wpx/cdn served the fresh page immediately; no cache purge needed after these edits.
+
+</details>"><a href="/changelog-astro-public/changelog/convention-astro/2026-10-15-convention-hub-night-sky"><time class="when" datetime="2026-10-15">Oct 15</time><span class="what"><b>Convention Hub night-sky restyle; home CTA repointed; MCP is back<span data-arr-new-tag hidden></span></b><span class="gist">The WordPress MCP came back and the queued styling work landed: the Convention Hub page now wears the Night Sky layout (hero, pills, six-card grid, closing section),…</span><span class="sub"><span class="pri high">High</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W</span></span></span></a></li><li class="star high" data-month="2026-10" data-priority="P1-high" data-search="a gallery of our own - and a convention site to hold the story <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> a whatsapp request to connect anne r.'s pixieset album went wonderfully rogue and became two new fellowship repositories: the pir® gallery (every album we make, kept on github) and the convention site (the story of the inaugural). a cname record now points gallery.psychedelicsinrecovery.org at pixieset, the wordpress convention hub page is live, and the whole story is cross-linked from every direction.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story →</summary>
+
+## 💬 how a favor grew legs
+
+it began with a simple ask in a whatsapp thread: anne r. wanted her pixieset album to live at gallery.psychedelicsinrecovery.org. the auto-connect path wanted the org's siteground master login over chat - declined, politely. the manual path needed exactly one dns record, added by christopher in the siteground zone editor on october 15:
+
+| type | host | points to |
+| ---- | ---- | --------- |
+| cname | `gallery` | `domain.pixieset.com` |
+
+anne picks the manual set-up option in pixieset, enters the subdomain, and the certificate follows within 48 hours. no credentials ever left anyone's hands.
+
+then the thread went rogue. a shared drive folder started gathering everyone's photos from denver - and a decision made itself: the photos of our recovery deserve a home we own.
+
+## 🖼️ two new rooms in the github home
+
+**[the pir® gallery](https://github.com/psychedelicsinrecovery/gallery)** - every album the fellowship makes, not tied to one event. conventions, gatherings, service years, whatever comes next: each album is a folder in the repository and a card in the portal. captions and credits come from filenames, with credits in the fellowship's anonymity tradition: first name + last initial. a [walkthrough](https://psychedelicsinrecovery.github.io/gallery/walkthrough.html) walks any member through adding photos - the send-it-in path (upload to drive, a trusted servant places them with care) or the do-it-with-us path (folders, a manifest builder, a push, and the photos are live in about a minute).
+
+**[the convention site](https://github.com/psychedelicsinrecovery/convention-astro)** - the inaugural's story on the fellowship's own ground: the four days in denver, what happened (the first gathering in person in the anniversary year, the announcement of *living psychedelic sober*, the streams, the scholarships), the gallery bridge, and past &amp; upcoming events. built from the same pattern as this astrolog - one night sky, many desks.
+
+both serve from github pages, free and fast, until the day we outgrow github. (and what a day that will be.)
+
+## 🔗 everything cross-linked
+
+- the wordpress **convention hub** page is live in the navbar at [psychedelicsinrecovery.org/convention-hub](https://www.psychedelicsinrecovery.org/convention-hub/) - the front door for anyone looking for the convention, its schedule, its stream, and its galleries.
+- the 2026 convention announcement page now points there too.
+- the convention site links back to the hub, the schedule, the stream, the committee, and the galleries.
+- the gallery's featured album card bridges to its astro home - the convention - while staying the fellowship's gallery, not the convention's.
+
+## 🪶 why this matters, in one sentence
+
+everyone now knows where things live: service pages for being informed, discord for gathering, github for the record - instead of getting lost in whatsapp threads, pdfs, and drive links. every gathering leaves a record, and the record has a front door.
+
+*the first album is being gathered. the rest of the story writes itself.*
+
+</details>"><a href="/changelog-astro-public/changelog/convention-astro/2026-10-15-a-gallery-of-our-own"><time class="when" datetime="2026-10-15">Oct 15</time><span class="what"><b>A gallery of our own - and a Convention site to hold the story<span data-arr-new-tag hidden></span></b><span class="gist">A WhatsApp request to connect Anne R.&#39;s Pixieset album went wonderfully rogue and became two new fellowship repositories: the PIR® Gallery (every album we make, kept on…</span><span class="sub"><span class="pri high">High</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W</span></span></span></a></li></ol><p class="empty" id="no-results" hidden>No entries match that search or filter.</p></div></section></main><footer><div class="wrap pir-foot"><div><a class="brand" href="/changelog-astro-public/" style="margin-bottom:.6rem"><img src="/changelog-astro-public/favicon.svg" alt="" width="34" height="34">AstroLog</a><span>What's shipped for Psychedelics In Recovery™, in plain language, and the write-ups behind it.</span><a class="tended" href="https://psychedelicsinrecovery.github.io/catalyst-desk-public/"><span class="cat-mark" aria-hidden="true"></span>Tended by <b>C.A.T.A.L.Y.S.T.</b>, PIR®'s helper fleet</a></div><!-- Every way around, in groups, an icon on each link (drawn by the kit from org.js: footer.groups). --><arrival-footer current="changelog"></arrival-footer></div></footer><nav class="dock" aria-label="Quick links"><div class="wrap"><span class="mark">PIR®</span><a href="https://psychedelicsinrecovery.github.io/"><i class="ph-fill ph-house" aria-hidden="true"></i><span class="lg">Entry portal</span><span class="sm">Hub</span></a><a href="/changelog-astro-public/"><i class="ph-fill ph-door-open" aria-hidden="true"></i>Porch</a><a href="/changelog-astro-public/changelog" aria-current="page"><i class="ph-fill ph-clock-counter-clockwise" aria-hidden="true"></i>Changelog</a><a href="/changelog-astro-public/library"><i class="ph-fill ph-books" aria-hidden="true"></i>Library</a><a href="/changelog-astro-public/ledger"><i class="ph-fill ph-scroll" aria-hidden="true"></i>Ledger</a><a href="/changelog-astro-public/map"><i class="ph-fill ph-map-trifold" aria-hidden="true"></i>Map</a><a href="https://discord.gg/MyprTq8w95" data-arrival-open="community"><i class="ph-fill ph-users-three" aria-hidden="true"></i>Community</a><a href="#arrive" data-arrival-open="splash"><i class="ph-fill ph-hand-waving" aria-hidden="true"></i><span data-arr-word="welcome">Welcome</span></a><a class="end" href="https://www.psychedelicsinrecovery.org/contact/" data-arrival-open="contact"><i class="ph-fill ph-chat-circle-text" aria-hidden="true"></i><span class="lg">Reach out</span><span class="sm">Contact</span></a></div></nav><!-- The star field (one copy, served by the hub) follows the kit's motion and cursor choices. --><script src="https://psychedelicsinrecovery.github.io/starfield.js" defer></script><script src="/alex-desk-public/assets/alex.js" defer></script><script src="/changelog-astro-public/astrolog.js" defer></script><script src="/changelog-astro-public/cookie/remembers.js"></script><script src="/changelog-astro-public/cookie/cookie.js"></script></body></html><script type="module">var e=document.getElementById(`search-input`),t=document.querySelectorAll(`.tabs button[data-priority]`),n=document.querySelectorAll(`#changelog-list .star`),r=document.querySelectorAll(`#changelog-list .chart-month`),i=document.getElementById(`no-results`),a=`all`;function o(){let t=e.value.trim().toLowerCase(),o=new Set,s=0;n.forEach(e=>{let n=(a===`all`||e.dataset.priority===a)&&(!t||(e.dataset.search??``).includes(t));e.hidden=!n,n&&(s++,o.add(e.dataset.month??``))}),r.forEach(e=>e.hidden=!o.has(e.dataset.month??``)),i.hidden=s>0,window.dispatchEvent(new Event(`scroll`))}e?.addEventListener(`input`,o),t.forEach(e=>e.addEventListener(`click`,()=>{t.forEach(e=>e.setAttribute(`aria-pressed`,`false`)),e.setAttribute(`aria-pressed`,`true`),a=e.dataset.priority??`all`,o()}));</script>

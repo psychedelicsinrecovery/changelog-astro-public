@@ -1,0 +1,153 @@
+<!DOCTYPE html><html lang="en" data-arrival-site="astrolog"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>The Gallery — Changelog</title><meta name="description" content="What's shipped for The Gallery, in plain language."><meta name="theme-color" content="#06050e"><link rel="icon" href="/changelog-astro-public/favicon.svg" type="image/svg+xml"><link rel="alternate icon" href="/changelog-astro-public/favicon.png"><link rel="alternate" type="application/rss+xml" title="PIR® AstroLog changelog" href="https://psychedelicsinrecovery.github.io/changelog-astro-public/rss.xml"><!-- Link previews (Discord, WhatsApp, iMessage, Telegram…): every URL absolute, a real JPEG. --><link rel="canonical" href="https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/gallery"><meta property="og:site_name" content="PIR® AstroLog"><meta property="og:type" content="website"><meta property="og:url" content="https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/gallery"><meta property="og:title" content="The Gallery — Changelog"><meta property="og:description" content="What's shipped for The Gallery, in plain language."><meta property="og:image" content="https://psychedelicsinrecovery.github.io/changelog-astro-public/og/page/porch.jpg"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:alt" content="The PIR® AstroLog's porch: what's shipped, and how it works, over a patch of night sky."><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="The Gallery — Changelog"><meta name="twitter:description" content="What's shipped for The Gallery, in plain language."><meta name="twitter:image" content="https://psychedelicsinrecovery.github.io/changelog-astro-public/og/page/porch.jpg"><meta name="twitter:image:alt" content="The PIR® AstroLog's porch: what's shipped, and how it works, over a patch of night sky."><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;0,9..144,700;0,9..144,800;1,9..144,400&amp;family=JetBrains+Mono:wght@400;500;600&amp;family=Manrope:wght@400;500;600;700&amp;display=swap"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/fill/style.css"><link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@phosphor-icons/web@2.1.2/src/regular/style.css"><!-- PIR's arrival kit, served from the hub. Load order matters: kit CSS, PIR's kit CSS, then the
+         design system and this site's layer. The scripts stay in <head> (not deferred) so the
+         visitor's light, motion and contrast apply before first paint. --><link rel="stylesheet" href="https://psychedelicsinrecovery.github.io/arrival/arrival.css"><link rel="stylesheet" href="https://psychedelicsinrecovery.github.io/arrival/org.css"><!-- The cookie in the corner (my-template patterns/the-cookie 1.1): what these pages keep on this device. --><link rel="stylesheet" href="/changelog-astro-public/cookie/cookie.css"><script src="https://psychedelicsinrecovery.github.io/arrival/org.js"></script><script src="https://psychedelicsinrecovery.github.io/arrival/arrival.js"></script><link rel="stylesheet" href="/alex-desk-public/assets/alex.css"><link rel="stylesheet" href="/changelog-astro-public/astrolog.css"></head><body class><a class="skip" href="#main">Skip to content</a><div class="progress" aria-hidden="true"></div><canvas id="starfield-canvas" aria-hidden="true"></canvas><!-- One row at every width: the brand, the kit's navbar (from org.js: it folds into "More", then
+         into a Menu button below 1100px, rather than wrapping) and the kit's tools. --><header class="top"><div class="wrap"><a class="brand" href="/changelog-astro-public/" aria-label="PIR® AstroLog, porch"><img src="/changelog-astro-public/favicon.svg" alt="" width="34" height="34"><span class="arr-brand-text"><span class="word">AstroLog</span> <small>PIR®</small></span></a><arrival-nav current="changelog"></arrival-nav><arrival-controls></arrival-controls></div></header><main id="main"><div class="wrap page-head" style="max-width:860px"><a class="crumb" href="/changelog-astro-public/changelog"><i class="ph-fill ph-arrow-left" aria-hidden="true"></i>All projects</a><h1><i class="ph-fill ph-images title-ic" aria-hidden="true"></i> The Gallery</h1><p class="lede">The fellowship&#39;s own photo albums.</p><div class="stats"><span><b>4</b> entries</span></div><div class="desk-cta" style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:.55rem;align-items:center"><a href="https://psychedelicsinrecovery.github.io/alex-desk-public/#desks" style="display:inline-flex;align-items:center;gap:.5rem;padding:.6rem 1.05rem;border-radius:999px;background:var(--surface-muted);color:var(--heading);font-weight:600;border:1px solid var(--line-strong);text-decoration:none"><i class="ph-fill ph-ticket" aria-hidden="true"></i> Every helpdesk</a></div></div><section class="band" style="padding-top:.5rem;padding-bottom:4.5rem" aria-label="The Gallery entries"><div class="wrap" style="max-width:860px"><div class="controls"><label class="searchbar"><i class="ph-fill ph-magnifying-glass" aria-hidden="true"></i><input type="search" id="search-input" placeholder="Search entries" aria-label="Search changelog entries"></label><div class="tabs" role="group" aria-label="Filter by priority"><button type="button" data-priority="all" aria-pressed="true">All</button><button type="button" data-priority="P0-critical" aria-pressed="false">Critical</button><button type="button" data-priority="P1-high" aria-pressed="false">High</button><button type="button" data-priority="P2-medium" aria-pressed="false">Medium</button><button type="button" data-priority="P3-low" aria-pressed="false">Low</button><button type="button" data-priority="P4-normal" aria-pressed="false">Normal</button></div></div><ol class="chart" id="changelog-list"><li class="chart-month" data-month="2026-12">December 2026</li><li class="star medium" data-month="2026-12" data-priority="P2-medium" data-search="the convention album, smaller by request <div class=&quot;tldr&quot;><i class=&quot;ph ph-eye-slash&quot;></i> <span><strong>tl;dr:</strong> at the request of the album's keeper, 44 pictures came down from the inaugural pir® convention album on december 17, 2026. the album now holds 317: 286 photographs and 31 stills from members' videos.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- 44 pictures are no longer in the album or on the gallery's site.
+- the other pictures keep their places and their addresses.
+- the album's own page and its provenance note give the new count.
+
+## if you would rather not appear
+
+any photo comes down on request: tell the gallery's trusted servants (`/techcom` in pir's discord).
+
+## where to see it
+
+- [the inaugural pir® convention album](https://psychedelicsinrecovery.github.io/gallery/?album=convention-2026)
+
+</details>"><a href="/changelog-astro-public/changelog/gallery/2026-12-17-the-convention-album-smaller-by-request"><time class="when" datetime="2026-12-17">Dec 17</time><span class="what"><b>The convention album, smaller by request<span data-arr-new-tag hidden></span></b><span class="gist">At the request of the album&#39;s keeper, 44 pictures came down from the Inaugural PIR® Convention album on December 17, 2026. The album now holds 317: 286 photographs and…</span><span class="sub"><span class="pri medium">Medium</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher with Alfred</span></span></span></a></li><li class="star high" data-month="2026-12" data-priority="P1-high" data-search="the gallery's viewer, at full light <div class=&quot;tldr&quot;><i class=&quot;ph ph-sun&quot;></i> <span><strong>tl;dr:</strong> a photograph opened in the gallery's viewer now shows at its full brightness. a style borrowed from another of pir's pages had dimmed it to less than half. the viewer also moves like a photographer's: swipe, the next picture ready before it is asked for, and the album's sections a tap apart.</span></div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **full brightness:** the viewer's frame had a common name that a borrowed stylesheet faded to 42 per cent. it has a name of its own now, and the picture shows as it was taken.
+- **the viewer:** the picture appears at once and sharpens as the full size arrives; the pictures on each side are fetched ahead; swipe left or right on a phone; arrow keys, home and end on a keyboard; a count and a caption line; escape or close, and the page returns to the picture it was opened from.
+- **the album page:** each picture keeps its place from the start and fades in when it has loaded (it simply appears for those who ask for less motion), and the album's sections sit at the top, a tap apart.
+- **phones:** the header's controls fit screens from 320 to 600 pixels wide.
+
+## where to see it
+
+- [the inaugural pir® convention album](https://psychedelicsinrecovery.github.io/gallery/?album=convention-2026)
+
+</details>"><a href="/changelog-astro-public/changelog/gallery/2026-12-17-the-gallery-viewer-at-full-light"><time class="when" datetime="2026-12-17">Dec 17</time><span class="what"><b>The gallery&#39;s viewer, at full light<span data-arr-new-tag hidden></span></b><span class="gist">A photograph opened in the gallery&#39;s viewer now shows at its full brightness. A style borrowed from another of PIR&#39;s pages had dimmed it to less than half. The viewer…</span><span class="sub"><span class="pri high">High</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher with Alfred</span></span></span></a></li><li class="star high" data-month="2026-12" data-priority="P1-high" data-search="the convention's photographs come home <div class=&quot;tldr&quot;><i class=&quot;ph ph-images&quot;></i> <span><strong>tl;dr:</strong> the inaugural pir® convention has its album in the fellowship's own gallery: the photographs of the week in denver, in twelve sections, on a page of its own. nothing went in before its yes was recorded, and every file was made web-sized with its location and every other trace taken out.</span></div>
+
+*updated december 18, 2026: the whole story of the album is now told here, from the yes to taking a picture down.*
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story</summary>
+
+## what changed
+
+- **a page of its own:** the album opens alone, with the convention's name and dates, the grid, the circle and the
+  viewer. every album in the gallery now has one.
+- **lighter to load:** each photo comes in three sizes, and every screen loads the smallest one that looks sharp on
+  it. often that is the new small copy, a third the size of the one the grid used before.
+
+## the yes came first
+
+nothing went into the gallery until the yes was recorded. on december 17, 2026, pir's custodian confirmed with the
+album's keeper that the photographs were given with permission to be shown. each picture's entry records that yes,
+and the gallery shows no picture without one.
+
+## where the pictures came from
+
+members took them on their own phones during the convention week: the inaugural pir® convention, october 8 to 11,
+2026, in denver, colorado. they were shared in the fellowship's drive folder, by message, and in the album its keeper
+first shared. in all, 397 different pictures and 32 videos came in.
+
+who took each picture is not recorded in the files, so no picture carries a credit yet. if one of them is yours, you
+can ask for your first name and last initial beside it.
+
+## what was done to each picture
+
+- turned upright and saved at three sizes.
+- everything hidden inside the file was removed: no location, no camera, no date. only the picture and its colour
+  profile remain.
+- the file name gives only the picture's place in the album and a few words for the moment.
+- the description says what the picture shows and names no one.
+- some pictures are stills taken from members' videos. the videos themselves are not in the gallery.
+
+## what is shown
+
+as of the evening of december 17, 2026: **317 pictures**, 286 photographs and 31 stills from 25 videos. they run in
+twelve sections: arriving and around town; the creek and the picnic; the climb; lakes, meadows and wildlife; friday,
+saturday and sunday at the convention; more from the stage; more from the hall; together; evenings; and heading home.
+within each section the pictures follow the time they were taken.
+
+## what was left out, and why
+
+- **8 pictures in swimwear** that someone might not expect to see online. they were shown to the album's keeper, who
+  agreed they stay out.
+- **1 picture** that waits for a caption from someone who was there.
+- **60 left out for privacy, or because they add nothing:** copies of a picture already kept; pictures that would
+  show a name, a phone number, a stranger's licence plate, or someone else's painting or text; close-ups of shop
+  goods; and a few that are not of the gathering.
+- **44 more came down on december 17, 2026,** at the request of the album's keeper (42 photographs and 2 stills):
+  pictures from before the convention began, and most of those from the climb.
+
+## taking a picture down
+
+anyone in a picture can ask for it to come down, and no reason is needed: type `/techcom` in pir®'s discord, or open
+an issue at [github.com/psychedelicsinrecovery/gallery/issues](https://github.com/psychedelicsinrecovery/gallery/issues).
+
+one limit, said plainly: the gallery is a public repository, and it keeps its history. a picture taken off the page
+stays in that history until a person with the role decides how to remove it. that is why the yes comes first.
+
+## adding yours
+
+[the walkthrough](https://psychedelicsinrecovery.github.io/gallery/walkthrough.html) shows every way to add a picture,
+from handing it to a trusted servant to doing it yourself. a picture is shown only once its yes is recorded.
+
+## who did this
+
+prepared for pir by its tech custodian, working with ai helpers, in december 2026. the helpers sorted, resized and
+described the pictures and built the album's page. every decision about what is shown was a person's.
+
+## why
+
+the photographs lived on a temporary album service while the gallery took shape. the fellowship decided that the
+photos of its recovery deserve a home it owns, and now they have one.
+
+## where to see it
+
+- [the inaugural pir® convention album](https://psychedelicsinrecovery.github.io/gallery/?album=convention-2026)
+- [the pir® gallery](https://psychedelicsinrecovery.github.io/gallery/)
+
+</details>"><a href="/changelog-astro-public/changelog/gallery/2026-12-17-the-convention-photographs-come-home"><time class="when" datetime="2026-12-17">Dec 17</time><span class="what"><b>The convention&#39;s photographs come home<span data-arr-new-tag hidden></span></b><span class="gist">The Inaugural PIR® Convention has its album in the fellowship&#39;s own gallery: the photographs of the week in Denver, in twelve sections, on a page of its own. Nothing…</span><span class="sub"><span class="pri high">High</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher with Alfred</span></span></span></a></li><li class="chart-month" data-month="2026-10">October 2026</li><li class="star high" data-month="2026-10" data-priority="P1-high" data-search="the app shell that ate the gallery, and the connector that slept <div class=&quot;tldr&quot;><i class=&quot;ph ph-lightbulb&quot;></i> <strong>tl;dr:</strong> the download links littlebird handed to the terminal served the littlebird app's own page shell instead of the files, so a faithful commit replaced both gallery pages with stubs (47 insertions, 813 deletions). both pages were restored through the github api directly and verified at the source. the wordpress connector turned out to be connected-but-disabled - the panel said connected while every ping bounced - and once re-enabled, the home page hero got its line-break, its trailing periods left, and the two-link teaser went live. standing rule born from this: no chat-download links for terminal handoffs, api pushes only.</div>
+
+<details>
+<summary><i class=&quot;ph ph-caret-right&quot;></i> read the full story →</summary>
+
+## 🕳️ the stub incident
+
+to hand the gallery's rebuilt index and walkthrough to the terminal, chat-download links were curled into the repo. but a chat-download link is an app route, not a file route: in a browser it renders the file, while curl received the littlebird app's single-page shell. the terminal committed that shell faithfully - 47 insertions, 813 deletions - and the live gallery briefly became a blank app page. the other thread's morning work (org.js landing, the reach-out moving to center stage) survived untouched on the remote; only the two page files were stubbed.
+
+## 🔧 the restoration
+
+the intact builds still lived in the session's workspace, so the repair skipped downloads entirely: full files pushed straight through the github api (walkthrough, then index), each verified against the raw source afterwards - org.js present, consent beside the reach-out, centered buttons, dock-safe scroll cue, carousel controls, honest pagination, the pulsing convention cta. the local clone still held the stubs; one git pull reconciles it.
+
+## 🔌 the connector that said connected
+
+the integrations panel showed wordpress.com as connected while every tool call bounced. the truth: the account was connected but switched off on the agent's side - a state the panel does not surface. an enable card bridged it. (a second discovery along the way: pir sites are edited through the emcp servers, so the wordpress.com connector was never the blocking path for this work.)
+
+## 🏠 the home page edits
+
+the two staged edits went live on the home page:
+
+- the hero heading now breaks after concluded, so thank you for gathering with us! sits on its own line by design, and the galleries line keeps its place beneath - no more orphaned us! - with trailing periods removed from the hero strings.
+- the teaser's second line now carries both links: github gallery points at the fellowship's gallery, and jump to the convention compilation points at the convention site. the temporary-pixieset line lost its trailing period too.
+
+all verified in the served html, not just the database.
+
+## 📐 the standing rule
+
+files for the terminal travel by api push or git, never by chat-download link - curl cannot tell an app shell from a file, and neither should we have asked it to.
+
+</details>"><a href="/changelog-astro-public/changelog/gallery/2026-10-16-the-app-shell-that-ate-the-gallery"><time class="when" datetime="2026-10-16">Oct 16</time><span class="what"><b>The app shell that ate the gallery, and the connector that slept<span data-arr-new-tag hidden></span></b><span class="gist">The download links Littlebird handed to the terminal served the Littlebird app&#39;s own page shell instead of the files, so a faithful commit replaced both gallery pages…</span><span class="sub"><span class="pri high">High</span><span class="by"><span class="arr-stack" aria-hidden="true"><arrival-avatar name="Christopher W" github="drasticstatic" size="18"></arrival-avatar></span>Christopher W</span></span></span></a></li></ol><p class="empty" id="no-results" hidden>No entries match that search or filter.</p></div></section></main><footer><div class="wrap pir-foot"><div><a class="brand" href="/changelog-astro-public/" style="margin-bottom:.6rem"><img src="/changelog-astro-public/favicon.svg" alt="" width="34" height="34">AstroLog</a><span>What's shipped for Psychedelics In Recovery™, in plain language, and the write-ups behind it.</span><a class="tended" href="https://psychedelicsinrecovery.github.io/catalyst-desk-public/"><span class="cat-mark" aria-hidden="true"></span>Tended by <b>C.A.T.A.L.Y.S.T.</b>, PIR®'s helper fleet</a></div><!-- Every way around, in groups, an icon on each link (drawn by the kit from org.js: footer.groups). --><arrival-footer current="changelog"></arrival-footer></div></footer><nav class="dock" aria-label="Quick links"><div class="wrap"><span class="mark">PIR®</span><a href="https://psychedelicsinrecovery.github.io/"><i class="ph-fill ph-house" aria-hidden="true"></i><span class="lg">Entry portal</span><span class="sm">Hub</span></a><a href="/changelog-astro-public/"><i class="ph-fill ph-door-open" aria-hidden="true"></i>Porch</a><a href="/changelog-astro-public/changelog" aria-current="page"><i class="ph-fill ph-clock-counter-clockwise" aria-hidden="true"></i>Changelog</a><a href="/changelog-astro-public/library"><i class="ph-fill ph-books" aria-hidden="true"></i>Library</a><a href="/changelog-astro-public/ledger"><i class="ph-fill ph-scroll" aria-hidden="true"></i>Ledger</a><a href="/changelog-astro-public/map"><i class="ph-fill ph-map-trifold" aria-hidden="true"></i>Map</a><a href="https://discord.gg/MyprTq8w95" data-arrival-open="community"><i class="ph-fill ph-users-three" aria-hidden="true"></i>Community</a><a href="#arrive" data-arrival-open="splash"><i class="ph-fill ph-hand-waving" aria-hidden="true"></i><span data-arr-word="welcome">Welcome</span></a><a class="end" href="https://www.psychedelicsinrecovery.org/contact/" data-arrival-open="contact"><i class="ph-fill ph-chat-circle-text" aria-hidden="true"></i><span class="lg">Reach out</span><span class="sm">Contact</span></a></div></nav><!-- The star field (one copy, served by the hub) follows the kit's motion and cursor choices. --><script src="https://psychedelicsinrecovery.github.io/starfield.js" defer></script><script src="/alex-desk-public/assets/alex.js" defer></script><script src="/changelog-astro-public/astrolog.js" defer></script><script src="/changelog-astro-public/cookie/remembers.js"></script><script src="/changelog-astro-public/cookie/cookie.js"></script></body></html><script type="module">var e=document.getElementById(`search-input`),t=document.querySelectorAll(`.tabs button[data-priority]`),n=document.querySelectorAll(`#changelog-list .star`),r=document.querySelectorAll(`#changelog-list .chart-month`),i=document.getElementById(`no-results`),a=`all`;function o(){let t=e.value.trim().toLowerCase(),o=new Set,s=0;n.forEach(e=>{let n=(a===`all`||e.dataset.priority===a)&&(!t||(e.dataset.search??``).includes(t));e.hidden=!n,n&&(s++,o.add(e.dataset.month??``))}),r.forEach(e=>e.hidden=!o.has(e.dataset.month??``)),i.hidden=s>0,window.dispatchEvent(new Event(`scroll`))}e?.addEventListener(`input`,o),t.forEach(e=>e.addEventListener(`click`,()=>{t.forEach(e=>e.setAttribute(`aria-pressed`,`false`)),e.setAttribute(`aria-pressed`,`true`),a=e.dataset.priority??`all`,o()}));</script>
