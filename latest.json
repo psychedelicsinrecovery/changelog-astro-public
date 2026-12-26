@@ -1,0 +1,978 @@
+{
+  "updated": "2026-12-26T16:29:01.330Z",
+  "entries": [
+    {
+      "title": "The ways on, at the top of the page",
+      "date": "2026-12-24",
+      "priority": "low",
+      "project": "GitHub",
+      "icon": "github-logo",
+      "url": "/changelog-astro-public/changelog/github/2026-12-25-the-ways-on-at-the-top",
+      "gist": "The top of PIR's page on GitHub now links the AstroLog and the reading room."
+    },
+    {
+      "title": "Up and down, from any page",
+      "date": "2026-12-24",
+      "priority": "low",
+      "project": "GitHub",
+      "icon": "github-logo",
+      "url": "/changelog-astro-public/changelog/github/2026-12-24-up-and-down-from-any-page",
+      "gist": "PIR's front site on GitHub now has one press to the top and one to the foot, on the page and in the cookie's card, and shows how far you have read."
+    },
+    {
+      "title": "The public calendar refuses a private event",
+      "date": "2026-12-24",
+      "priority": "medium",
+      "project": "calendar",
+      "icon": "folder-simple",
+      "url": "/changelog-astro-public/changelog/calendar/2026-12-24-a-private-event-is-refused",
+      "gist": "PIR®'s public calendar now stops itself if a file marked private is ever put into it. No meeting on it changed."
+    },
+    {
+      "title": "Four more meetings have a Join link",
+      "date": "2026-12-24",
+      "priority": "low",
+      "project": "calendar",
+      "icon": "folder-simple",
+      "url": "/changelog-astro-public/changelog/calendar/2026-12-24-four-more-meetings-have-a-join-link",
+      "gist": "four meetings that are open now have a Join link on PIR®'s calendar, the one PIR®'s own online meetings page publishes."
+    },
+    {
+      "title": "A disclaimer in plain words",
+      "date": "2026-12-24",
+      "priority": "low",
+      "project": "GitHub",
+      "icon": "github-logo",
+      "url": "/changelog-astro-public/changelog/github/2026-12-24-a-disclaimer-in-plain-words",
+      "gist": "A short page now says what this home is, what it does not promise, and how to ask for a correction."
+    }
+  ],
+  "items": [
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████ ██ ██ ████ ████ ██ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-25",
+      "d": "2026-12-25",
+      "ts": "2026-12-25T05:01:58Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██ ██████ ██████ ████ ████ ████ ██ ██",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-25T04:59:53Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Memo: docs(profile): the ways on, up front on PIR's page",
+      "k": "ledger · Organization profile",
+      "i": "notebook",
+      "h": "https://github.com/psychedelicsinrecovery/.github/commit/2a297b21fe08cdbf1b4a17b67ac5d81f802618c8",
+      "d": "2026-12-24",
+      "ts": "2026-12-25T04:59:50Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██ ████ ████ ████ ████ ████ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-25T00:37:40Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██ ██████ ██████ ██ ████ ████ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-25T00:13:00Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(nav): up and down at the foot of every page and in the cookie's card",
+      "k": "ledger · GitHub hub",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/psychedelicsinrecovery.github.io/commit/35305818528d9b768992c5bf511925e36db4b80e",
+      "d": "2026-12-24",
+      "ts": "2026-12-25T00:12:30Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████████ ████████ ██ ██ ████████ ██████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T23:02:00Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██ ██████ ██████ ████ ████ ████████ ████████ ██",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T23:00:34Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Lock: security(check): a private event is refused here, in a draft too",
+      "k": "ledger · calendar",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/3e922ed6eb22bdecd15540cfb309e5c798850f0d",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T23:00:31Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████ ████████ ████ ██ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T14:29:15Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(events): Join, beside four more meetings that are open now",
+      "k": "ledger · calendar",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/11e986bf9bf80904cd6e30719aa0c4e7e0b668d6",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T14:28:52Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Bug: fix(check): keep may name the text under the front matter, as the schema page says",
+      "k": "ledger · calendar",
+      "i": "wrench",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/f5d8890fc632f82180a5bc5cba550b81fa8f87b7",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T14:28:51Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ██████ ██████ ██ ████ ████ ██████ ██",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T14:21:49Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██████ ██████ ██ ████████ ██ ██████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T14:20:09Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Memo: docs(disclaimer): a disclaimer in plain words, linked from the front page",
+      "k": "ledger · Organization profile",
+      "i": "article",
+      "h": "https://github.com/psychedelicsinrecovery/.github/commit/a6a6bc5c2413e87f56e26e8eb20bd86f889cf023",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T14:19:34Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(vault): the home's own vault, first version",
+      "k": "ledger · vault",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/vault/commit/b021d3da0bd8b89d2f601b935eaf0345e0465ed1",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T14:15:32Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ████ ████ ██████ ██████ ██████ ████ ██ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T11:17:15Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(give): a give window at the foot of every page, leading to PIR's 7th Tradition page",
+      "k": "ledger · GitHub hub",
+      "i": "sparkle",
+      "h": "https://github.com/psychedelicsinrecovery/psychedelicsinrecovery.github.io/commit/5f028f61dd8b34e08b11475fbd4398042d398956",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T11:15:50Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██ ██████ ██████ ████ ████ ████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T11:08:00Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ████ ████████ ██████ ██████ ████ ██ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T11:04:05Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██ ██████ ██████ ████ ████ ██ ██████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T11:02:05Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(events): Join, beside the seventeen meetings PIR publishes an open link for",
+      "k": "ledger · calendar",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/67ba0ec0f3580a1a1f331922f1bc41bdfe330541",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T11:00:36Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Lock: security(check): a public meeting's own link, one narrow exception",
+      "k": "ledger · calendar",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/791f9de9ae6129e182b3145ed925d23b2369a0ab",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T11:00:35Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████████ ████████ ████ ████ ██████ ██████ ██████ ████ ██ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T10:49:45Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Bug: fix(security): the home's own contact address stays",
+      "k": "ledger · Organization profile",
+      "i": "wrench",
+      "h": "https://github.com/psychedelicsinrecovery/.github/commit/7bf974e143c6ddb247c184a98287e312019964d9",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T10:48:05Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██████ ██████ ████ ████ ██████ ████ ████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-24",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T10:45:35Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Memo: docs(rules): contributing, security and licence pages in plain words",
+      "k": "ledger · Organization profile",
+      "i": "article",
+      "h": "https://github.com/psychedelicsinrecovery/.github/commit/b3596f1136192243c373792d9ee99c5e046ad547",
+      "d": "2026-12-24",
+      "ts": "2026-12-24T10:45:16Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████████ ████ ██████ ██████ ████ ██████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-23",
+      "d": "2026-12-23",
+      "ts": "2026-12-24T02:22:55Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██ ██████ ██████ ████ ████ ████████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-23",
+      "d": "2026-12-23",
+      "ts": "2026-12-24T02:20:32Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Memo: docs(coach): a coach's page and a helper's manners deck",
+      "k": "ledger · Organization profile",
+      "i": "notebook",
+      "h": "https://github.com/psychedelicsinrecovery/.github/commit/ae23986f9f881f11b5a066aa0caf3d9a44f88897",
+      "d": "2026-12-23",
+      "ts": "2026-12-24T02:20:28Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "entry",
+      "t": "The ways on, at the top of the page",
+      "k": "changelog · GitHub",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/github/2026-12-25-the-ways-on-at-the-top",
+      "d": "2026-12-24",
+      "who": "The web desk, with Alfred (Claude Code)"
+    },
+    {
+      "type": "entry",
+      "t": "Up and down, from any page",
+      "k": "changelog · GitHub",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/github/2026-12-24-up-and-down-from-any-page",
+      "d": "2026-12-24",
+      "who": "The web desk, with Alfred (Claude Code)"
+    },
+    {
+      "type": "entry",
+      "t": "The public calendar refuses a private event",
+      "k": "changelog · calendar",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/calendar/2026-12-24-a-private-event-is-refused",
+      "d": "2026-12-24",
+      "who": "Alfred"
+    },
+    {
+      "type": "entry",
+      "t": "Four more meetings have a Join link",
+      "k": "changelog · calendar",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/calendar/2026-12-24-four-more-meetings-have-a-join-link",
+      "d": "2026-12-24",
+      "who": "Alfred"
+    },
+    {
+      "type": "entry",
+      "t": "A disclaimer in plain words",
+      "k": "changelog · GitHub",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/github/2026-12-24-a-disclaimer-in-plain-words",
+      "d": "2026-12-24",
+      "who": "Alfred (Claude Code)"
+    },
+    {
+      "type": "entry",
+      "t": "The 7th Tradition page, one press from the foot of every page",
+      "k": "changelog · GitHub",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/github/2026-12-24-the-seventh-tradition-from-every-page",
+      "d": "2026-12-24",
+      "who": "The web desk, with Alfred (Claude Code)"
+    },
+    {
+      "type": "entry",
+      "t": "Join a meeting from the calendar",
+      "k": "changelog · calendar",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/calendar/2026-12-24-join-from-the-calendar",
+      "d": "2026-12-24",
+      "who": "Alfred"
+    },
+    {
+      "type": "entry",
+      "t": "The rule pages open with plain words",
+      "k": "changelog · GitHub",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/github/2026-12-24-the-rule-pages-in-plain-words",
+      "d": "2026-12-24",
+      "who": "Alfred (Claude Code)"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ██████ ████████ ████ ██████ ██ ██████ ██ ████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-23",
+      "d": "2026-12-23",
+      "ts": "2026-12-23T13:37:02Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ████ ████████ ██ ████ ██████ ██ ████████ ██████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-23",
+      "d": "2026-12-23",
+      "ts": "2026-12-23T12:14:40Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "entry",
+      "t": "A coach's page for whoever arrives to help",
+      "k": "changelog · GitHub",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/github/2026-12-23-a-coachs-page",
+      "d": "2026-12-23",
+      "who": "The web desk, with Alfred (Claude Code)"
+    },
+    {
+      "type": "entry",
+      "t": "Salt Lake City moves to Suite #205; in-person only for now",
+      "k": "changelog · pir-tech",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/pir-tech/2026-12-23-salt-lake-city-suite-205-in-person-only",
+      "d": "2026-12-23",
+      "who": "Christopher with Littlebird"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██ ██████ ████████ ████ ████ ██ ██ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-22",
+      "d": "2026-12-22",
+      "ts": "2026-12-22T14:00:50Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(render): the PIR® logo under every page this repository prints",
+      "k": "ledger · Tech Committee (public)",
+      "i": "palette",
+      "h": "https://github.com/psychedelicsinrecovery/tech-committee-public/commit/7ec380d1a243f6276cbef73e197c6f861699e482",
+      "d": "2026-12-22",
+      "ts": "2026-12-22T13:56:18Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(render): the PIR® logo under every page this repository prints",
+      "k": "ledger · Public Relations (public)",
+      "i": "palette",
+      "h": "https://github.com/psychedelicsinrecovery/public-relations-public/commit/ac52114886dcbc50a46b77e358568f88924f2868",
+      "d": "2026-12-22",
+      "ts": "2026-12-22T13:56:15Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(render): the PIR® logo under every page this repository prints",
+      "k": "ledger · Literature Committee (public)",
+      "i": "palette",
+      "h": "https://github.com/psychedelicsinrecovery/literature-committee-public/commit/20e5520d48ec29fd6b6e9faaea8702a68e47cc1a",
+      "d": "2026-12-22",
+      "ts": "2026-12-22T13:56:12Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "entry",
+      "t": "One loose page now says it is PIR®'s",
+      "k": "changelog · GitHub",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/github/2026-12-22-a-watermark-on-every-printed-page",
+      "d": "2026-12-22",
+      "who": "Alfred"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(page): find a gathering: a search field at the top of this calendar",
+      "k": "ledger · calendar",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/8638a1f62e440387e267be6c115e4fcc7acf741f",
+      "d": "2026-12-20",
+      "ts": "2026-12-20T06:41:02Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████████ ████ ██████ ██████ ████ ████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-20",
+      "d": "2026-12-20",
+      "ts": "2026-12-20T06:39:48Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "entry",
+      "t": "Find a meeting on the calendar",
+      "k": "changelog · GitHub",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/github/2026-12-20-find-a-meeting-on-the-calendar",
+      "d": "2026-12-20",
+      "who": "Christopher + Alfred"
+    },
+    {
+      "type": "entry",
+      "t": "December full record filed; Readiness feedback goes to Rick B",
+      "k": "changelog · GSR Committee",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/gsr-com/2026-12-23-december-gsr-full-record-filed",
+      "d": "2026-12-19",
+      "who": "Christopher with Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "December 2026 GSR minutes and full record",
+      "k": "changelog · GSR Committee",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/gsr-com/2026-12-19-gsr-december-2026-minutes-and-full-record",
+      "d": "2026-12-19",
+      "who": "Karyn S, GSR Subcommittee chair"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██ ████ ████ ████████ ██████ ████ ████████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-18",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T15:18:20Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Recycle: refactor: the dinners are hosted by trusted servants; the artwork's style is credited as it is",
+      "k": "ledger · convention-astro",
+      "i": "palette",
+      "h": "https://github.com/psychedelicsinrecovery/convention-astro/commit/68b30f405d9afe26dc73dd3ed893ac4fe7161c9f",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T15:13:39Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Memo: docs(keepers): one page for whoever keeps PIR's Google calendars",
+      "k": "ledger · calendar",
+      "i": "notebook",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/abc68c752039b038dabaa4f11f9290516b428702",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T15:13:27Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(recordings): the sixth picture, Indigenous Perspective",
+      "k": "ledger · Brand assets",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/brand-assets/commit/dd0a1971514bb533bd77664a8691688ca7a4bd5f",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:56:14Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat: artwork for five of the fellowship's recordings, with where it came from",
+      "k": "ledger · Brand assets",
+      "i": "palette",
+      "h": "https://github.com/psychedelicsinrecovery/brand-assets/commit/ad5655e2bbb8d05c74f51d777ef0c82a1fbc8838",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:25:52Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████████ ████████ ████ ████████ ████ ████████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-18",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:24:39Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████ ████████ ████████ ████ ██████ ████████ ████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-18",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:22:41Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Lock: security(check): the privacy check reads inline drawings again, as on main",
+      "k": "ledger · calendar",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/c5644336ebb568e01cc0cee11cc03031681ab58c",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:22:02Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(gallery): one clear way from the convention's preview to its full album",
+      "k": "ledger · convention-astro",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/convention-astro/commit/1fedc1e996942beb869605548ec92afd1a9ea84b",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:21:15Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Memo: docs(gallery): the album's old host is no longer named on the convention site",
+      "k": "ledger · convention-astro",
+      "i": "notebook",
+      "h": "https://github.com/psychedelicsinrecovery/convention-astro/commit/f5e81d47d920364ab34a6eb074a5918f990c4188",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:19:08Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Lock: security(check): no exception in the privacy check; the icon stylesheet is a subset instead",
+      "k": "ledger · calendar",
+      "i": "palette",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/4bbb9e98824a78eeec55f4ccc655b3a6f18c34ad",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:18:49Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Memo: docs(gallery): the album's old host is no longer named to visitors",
+      "k": "ledger · gallery",
+      "i": "notebook",
+      "h": "https://github.com/psychedelicsinrecovery/gallery/commit/d4347977972f7044b01a07a145426ccdb97acead",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:18:17Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Bug: fix(gallery): the convention viewer shows the picture at full light",
+      "k": "ledger · convention-astro",
+      "i": "wrench",
+      "h": "https://github.com/psychedelicsinrecovery/convention-astro/commit/9ac470c42c6c0e7978e285154a47ae1d7371d0e2",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:17:27Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "████ ████ ████ ██ ██████ ████ ████████ ████ ████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-18",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:16:21Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Bug: fix(kit): the home's bar stays one row, as on the porch",
+      "k": "ledger · calendar",
+      "i": "wrench",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/bcb1d79b9b1c75e66db0d774fa39e79456607239",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:15:43Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Wrench: config(follow): PIR's calendar can follow PIR's Google calendars from GitHub Actions",
+      "k": "ledger · calendar",
+      "i": "gear-six",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/529bf9e0561093b7fa898e2825a9781513c48f0d",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:12:23Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Sparkles: feat(page): a plain line for people who want less than the whole calendar",
+      "k": "ledger · calendar",
+      "i": "arrows-clockwise",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/77790826e75fbe20b1958dbd453698494ada23b0",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:09:13Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": ":Bug: fix(kit): the bar's buttons show their pictures, from the calendar's own address",
+      "k": "ledger · calendar",
+      "i": "wrench",
+      "h": "https://github.com/psychedelicsinrecovery/calendar/commit/2fcd144560fe58a5aa072f5005e6116415ddfb7d",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T14:08:20Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████████ ████ ████ ████████ ████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-18",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T13:09:45Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ██████ ████████ ██████ ████ ██████ ████████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-18",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T12:13:31Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ██████ ████████ ████ ████████ ████ ████████ ██████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-18",
+      "d": "2026-12-18",
+      "ts": "2026-12-18T11:43:41Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "ledger",
+      "t": "██████ ████████ ████████ ██████ ████ ████ ████████ ████",
+      "k": "ledger · AstroLog source · private",
+      "i": "lock-simple",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/ledger#d-2026-12-17",
+      "d": "2026-12-17",
+      "ts": "2026-12-18T01:57:56Z",
+      "who": "Christopher W"
+    },
+    {
+      "type": "entry",
+      "t": "A page for whoever keeps the calendars",
+      "k": "changelog · calendar",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/calendar/2026-12-18-a-page-for-whoever-keeps-the-calendars",
+      "d": "2026-12-18",
+      "who": "Christopher with Alfred"
+    },
+    {
+      "type": "entry",
+      "t": "The convention's album reads right",
+      "k": "changelog · The Convention site",
+      "i": "sparkle",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/convention-astro/2026-12-18-the-convention-album-reads-right",
+      "d": "2026-12-18",
+      "who": "Christopher with Alfred"
+    },
+    {
+      "type": "entry",
+      "t": "Site tips get their own button and the Convention Hub stops fading out on phones",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-18-site-tips-cta-and-convention-hub-fade",
+      "d": "2026-12-18",
+      "who": "Christopher + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "Recording collection completed, mobile calendar repaired and site tips tucked away",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-18-recordings-grid-mobile-calendar-and-site-tips",
+      "d": "2026-12-18",
+      "who": "Christopher + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "Three more recording artworks and centered calendar guidance",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-18-final-recording-art-and-modal-centering",
+      "d": "2026-12-18",
+      "who": "Christopher + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "Editor-visible calendar copy, clearer Hub entrances and recording art",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-18-editor-visible-calendars-hub-and-recording-art",
+      "d": "2026-12-18",
+      "who": "Christopher + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "Homepage rendering repair: origin improved, host cache still blocks sign-off",
+      "k": "changelog · Tech Com",
+      "i": "sparkle",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-17-homepage-rendering-repair-and-verification-gate",
+      "d": "2026-12-17",
+      "who": "Christopher + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "An open-door homepage study for 2027, and a clearer calendar guide",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-17-open-door-homepage-study-and-calendar-guide",
+      "d": "2026-12-17",
+      "who": "Christopher + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "The album comes home to the pages, the bounce retires, and the fellowship weighs in",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-17-album-home-bounce-retires-and-the-fellowship-weighs-in",
+      "d": "2026-12-17",
+      "who": "Christopher + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "The calendar wears the hub, and offers Google first",
+      "k": "changelog · GitHub",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/github/2026-12-17-the-calendar-wears-the-hub",
+      "d": "2026-12-17",
+      "who": "Christopher + Alfred"
+    },
+    {
+      "type": "entry",
+      "t": "The convention album, smaller by request",
+      "k": "changelog · The Gallery",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/gallery/2026-12-17-the-convention-album-smaller-by-request",
+      "d": "2026-12-17",
+      "who": "Christopher with Alfred"
+    },
+    {
+      "type": "entry",
+      "t": "Two-site motion rollout: first changes saved, runtime issues still open",
+      "k": "changelog · Tech Com",
+      "i": "sparkle",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-17-two-site-motion-first-rollout",
+      "d": "2026-12-17",
+      "who": "Christopher + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "The gallery's viewer, at full light",
+      "k": "changelog · The Gallery",
+      "i": "sparkle",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/gallery/2026-12-17-the-gallery-viewer-at-full-light",
+      "d": "2026-12-17",
+      "who": "Christopher with Alfred"
+    },
+    {
+      "type": "entry",
+      "t": "Every group has its page",
+      "k": "changelog · The AstroLog",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/changelog-astro/2026-12-17-every-group-has-its-page",
+      "d": "2026-12-17",
+      "who": "Christopher with Alfred"
+    },
+    {
+      "type": "entry",
+      "t": "Two-site experience sweep: atmosphere that breathes, wayfinding that stays steady",
+      "k": "changelog · Tech Com",
+      "i": "star-four",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-17-two-site-experience-sweep",
+      "d": "2026-12-17",
+      "who": "Christopher + Littlebird"
+    },
+    {
+      "type": "entry",
+      "t": "A one-file minify exclusion restores fresh homepage CSS delivery",
+      "k": "changelog · Tech Com",
+      "i": "sparkle",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/changelog/tech-com/2026-12-17-homepage-css-exclusion-restores-delivery",
+      "d": "2026-12-17",
+      "who": "Christopher + Littlebird"
+    },
+    {
+      "type": "doc",
+      "t": "Member materials: canonical reference catalogue",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/member-materials",
+      "d": "2026-11-23"
+    },
+    {
+      "type": "doc",
+      "t": "How Staying Connected took shape",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/2026-11-21-parking-lot-explainer-draft",
+      "d": "2026-11-22"
+    },
+    {
+      "type": "doc",
+      "t": "Contacts - who is who in this story",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/contacts",
+      "d": "2026-10-15"
+    },
+    {
+      "type": "doc",
+      "t": "The resource shelf",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/resources-the-resource-shelf",
+      "d": "2026-10-15"
+    },
+    {
+      "type": "doc",
+      "t": "Why the site got slow (and why it wasn't Claude, Littlebird, or AI)",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/why-the-site-was-slow-and-it-wasnt-ai",
+      "d": "2026-10-08"
+    },
+    {
+      "type": "doc",
+      "t": "PIR's email setup, explained for volunteers",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/email-and-domain-basics",
+      "d": "2026-10-04"
+    },
+    {
+      "type": "doc",
+      "t": "How A.L.E.X. works (and why it's built this way)",
+      "k": "library",
+      "i": "book-open-text",
+      "h": "https://psychedelicsinrecovery.github.io/changelog-astro-public/library/how-alex-works",
+      "d": "2026-10-04"
+    }
+  ]
+}
